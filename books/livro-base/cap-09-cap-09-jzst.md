@@ -18,7 +18,7 @@ A diferença entre as duas formas não é que uma seja superior à outra. É que
 Entre os treze elementos, o Espírito ocupa uma posição única. Não pode ser aprendido através dos métodos comuns. Não responde ao mesmo tipo de atenção que os outros elementos respondem. Chega, quando chega, por um caminho que os praticantes que o trilharam raramente conseguem descrever com precisão — e que, curiosamente, quase sempre descrevem da mesma forma: como algo que já estava lá, esperando que a pessoa ficasse quieta o suficiente para perceber.
 Os que chegaram ao Espírito costumam dizer que ele não é um elemento como os outros: não é uma força do mundo, mas uma força anterior ao mundo — a substância de que a consciência é feita, antes que ela se decida por uma forma. Combinar o Espírito com outros elementos não os amplifica: os neutraliza, tornando o ataque neutro a resistências e vulnerabilidades, como se o Espírito lembresse a todos os elementos que, no fundo, são feitos da mesma coisa. E seres compostos de Espírito em sua essência são completamente imunes ao Espírito lançado de fora — porque não se pode usar uma coisa contra ela mesma.
 Não existe um caminho ensinável para o Espírito. Existe, apenas, a possibilidade de que alguém que foi longe o suficiente em seu próprio caminho o encontre esperando do outro lado.
-# Elementos e seus efeitos
+## Elementos e seus efeitos
 - Fogo - *Efeito Positivo:* Empolgar - *Efeito Negativo:* Queimação
 - Água - *Efeito Positivo:* Encharcar - *Efeito Negativo:* Derrubar
 - Ar - *Efeito Positivo:* Purificar - *Efeito Negativo:* Empurrar
@@ -33,7 +33,7 @@ Não existe um caminho ensinável para o Espírito. Existe, apenas, a possibilid
 - Morte: - *Efeito Positivo:* Mortificar - *Efeito Negativo:* Necrosar
 - Espírito - *Efeito Positivo:* Restituir - *Efeito Negativo:* Fragmentar
 
-# Vulnerabilidades e Resistências Elementais
+## Vulnerabilidades e Resistências Elementais
 Espíritos são formados majoritariamente por um ou mais elementos. Como tal, eles possuem certas resistências e certas vulnerabilidades que outros seres não possuem, devido a essa condição especial de composição de seus corpos.
 *Algo Importante de se ressaltar é que não existe soma de resistências ou de vulnerabilidades (um espírito feito por 2 elementos vulneráveis a água não recebe vulnerabilidade dupla a água, apenas uma vulnerabilidade padrão) no entanto uma resistência anula uma vulnerabilidade, e vice-versa (um espírito que possua uma resistência a água, e uma vulnerabilidade a água, não recebe nenhum modificador de dano para a água, porém se ele possuir 2 resistências a água e 1 única vulnerabilidade, então ele terá resistência a água)*
 ### Fogo
@@ -140,10 +140,10 @@ Espíritos são formados majoritariamente por um ou mais elementos. Como tal, el
 ### Espírito
 *Espírito Funciona de forma diferente dos demais elementos, pois ataques imbuídos com o elemento espírito são neutros em relação a todos os elementos, independentemente dos outros elementos utilizados (um espírito de água, que tem resistência natural ao fogo, iria tomar dano ígneo comum de uma magia que possua como seus elementos fogo e espírito). Em contrapartida, qualquer espírito que possua o elemento espírito em sua composição é completamente imune a todo o dano proveniente de magias que contenham o elemento espirito em sua composição.*
 
-# Diferentes tipos de magia (e como criar cada tipo)
-## Feitiçaria 
+## Diferentes tipos de magia (e como criar cada tipo)
+### Feitiçaria 
 *Instantânea, no momento*
-### Elementos
+#### Elementos
 Todo personagem possui **13 elementos** disponíveis: Fogo, Água, Ar, Terra, Gelo, Metal, Eletricidade, Madeira, Luz, Trevas, Vida, Morte e Espírito.
 **Distribuição de pontos de elemento:**
 - Todos os elementos começam em 0.
@@ -151,14 +151,14 @@ Todo personagem possui **13 elementos** disponíveis: Fogo, Água, Ar, Terra, Ge
 - A cada nível subsequente, todo personagem recebe **+2 pontos de elemento**.
 - O valor máximo de um mesmo elemento é igual a **3 + nível do personagem**.
 - O elemento **Espírito** é exceção — seus pontos só podem ser adquiridos através da habilidade **Iluminação**, nunca através dos pontos comuns de elemento.
-### Domínios
+#### Domínios
 Todo personagem possui **4 Domínios**: Invocação, Manipulação, Emanação e Transformação. Os Domínios definem _como_ o personagem usa seus elementos.
 **Distribuição de pontos de domínio:**
 - Todos os domínios começam em 0.
 - No nível 1, todo personagem recebe **2 pontos de domínio** para distribuir livremente.
 - A cada **nível par** subsequente (2, 4, 6, 8...), todo personagem recebe **+1 ponto de domínio**.
 - O valor máximo de um mesmo domínio é igual a **1 + nível do personagem**.
-#### Os quatro Domínios e seus efeitos:
+##### Os quatro Domínios e seus efeitos:
 **Invocação** — Aumenta o dano ou potência do feitiço em +1 por ponto investido, somado ao resultado final da rolagem. Esse bônus se acumula com o bônus de Arcanismo do personagem.
 > **Exemplo:** Um conjurador com Fogo 4 e Invocação 3 conjura um feitiço usando apenas esses dois. O menor domínio é Invocação (3) e o menor elemento é Fogo (4), resultando em uma rolagem de **3d8**. Ao resultado soma-se o valor de **Arcanismo** do personagem e **+3** pelo nível de Invocação.
 
@@ -188,19 +188,19 @@ A feitiçaria (e não obstante, a magia) nasce do encontro entre o _o quê_ e o 
 | **Vida**         | O conjurador cria vida do nada — um ser vivo simples, como um inseto, fungo ou planta, que surge e passa a agir completamente por instinto, sem qualquer ligação com o conjurador.                                         | O conjurador pega a vitalidade já presente em criaturas ou plantas ao redor e a redireciona de formas impossíveis — acelerando o crescimento de uma semente em segundos, fazendo um animal ferido se recuperar instantaneamente ou forçando uma planta a florescer no inverno. Ao cessar, o organismo volta ao seu ritmo biológico natural.                         | O alvo passa a transbordar vitalidade como um ser em plena saúde — suas feridas param de sangrar, seu metabolismo acelera visivelmente, e criaturas doentes ou moribundas próximas a ele sentem o impulso vital emanando de seu corpo.          | Um objeto inanimado — uma cadeira, uma pedra, uma espada — é inteiramente convertido em um ser vivo real, com instintos, necessidades e comportamento próprio, completamente autônomo e imprevisível.                                       |
 | **Morte**        | O conjurador cria energia necrótica do nada — uma força de decomposição que se instala onde cai, apodrecendo matéria orgânica, extinguindo chamas pequenas e permanecendo no local como uma presença de decaimento real.   | O conjurador pega a entropia e o apodrecimento já presentes no ambiente — um cadáver, um fruto podre, uma planta murcha — e os amplifica ou redireciona de formas impossíveis, acelerando a decomposição em direções específicas ou fazendo o decaimento regredir momentaneamente. Ao cessar, a matéria volta ao seu ritmo natural de deterioração.                 | O alvo passa a irradiar a presença da morte — plantas próximas murcham, animais fogem instintivamente, e criaturas sensíveis à energia vital sentem o frio do sepulcro emanando de seu corpo.                                                   | Uma criatura viva é inteiramente convertida em matéria morta e inerte — não morre gradualmente, simplesmente deixa de estar viva em um instante, tornando-se um cadáver seco e sem decomposição ativa.                                      |
 Vale lembrar que os exemplos acima representam apenas _uma_ das inúmeras formas de expressar cada combinação. As regras definem a estrutura; a criatividade do jogador e a lógica temática de cada elemento e domínio definem a forma. Combine, improvise e construa feitiços que façam sentido para o seu personagem e para o momento — desde que o efeito seja coerente com os elementos e domínios investidos.
-### Construindo um Feitiço
+#### Construindo um Feitiço
 Feitiços são construídos livremente no momento da conjuração. O jogador escolhe:
 **1. Elemento(s)** — Quantos e quais elementos serão usados. Cada elemento adicional além do primeiro combina as possibilidades temáticas dos elementos envolvidos (ex: Fogo + Água = vapor; Ar + Eletricidade = relâmpago direcionado pelo vento).
 **2. Domínio(s)** — Quais dos 4 domínios serão aplicados. Qualquer combinação é válida. Cada domínio ativado contribui com seu efeito e adiciona ao custo.
 **3. Efeito** — O jogador descreve o que o feitiço faz dentro do temático dos elementos escolhidos. Cada elemento possui uma lista de efeitos base como referência, mas o jogador pode improvisar efeitos coerentes com o elemento a critério do mestre.
-### Instantaneidade e Consequências Persistentes
+#### Instantaneidade e Consequências Persistentes
 Todos os feitiços são **instantâneos** — eles acontecem e terminam no momento da conjuração. No entanto, suas **consequências físicas e narrativas persistem naturalmente** no mundo, sem custo adicional, pois são resultado real da alteração que o feitiço causou.
 > **Exemplos:**
 > - Um feitiço de Água que dissolve uma parede de pedra é instantâneo, mas a parede permanece destruída.
 > - Um feitiço de Ar que lança um inimigo para longe é instantâneo, mas o inimigo cai onde caiu.
 > - Um feitiço de Manipulação que levanta um rochedo é instantâneo — o rochedo sobe. Para mantê-lo no ar, o conjurador pode reativar o feitiço a cada rodada, pagando o custo novamente.
 A distinção importante é: **o feitiço não persiste, mas o mundo sim.**
-### Cálculo de Dano
+#### Cálculo de Dano
 Feitiços que causam dano rolam **XdY**, onde:
 - **X** = valor do **menor domínio** utilizado na conjuração
 - **Y** = valor do **menor elemento** utilizado na conjuração × 2
@@ -209,22 +209,22 @@ Ao resultado somam-se o **valor de Arcanismo** do personagem e o **valor de Invo
 > - Menor domínio = Manipulação (1) → X = 1
 > - Menor elemento = Eletricidade (2) → Y = 2 × 2 = 4
 > - Rolagem: **1d4 + Arcanismo + 3** (bônus de Invocação)
-### Custo em PM
+#### Custo em PM
 **Custo total = número de domínios utilizados + número de elementos utilizados**
 > **Exemplos:**
 > - 1 elemento + 1 domínio = **2 PM**
 > - 2 elementos + 2 domínios = **4 PM**
 > - 3 elementos + 4 domínios = **7 PM**
-### Tipo de Ação
+#### Tipo de Ação
 Conjurar um feitiço consome uma **ação primária** por padrão. Habilidades específicas de certas especializações podem reduzir ou alterar o tipo de ação necessário.
-### Teste de Acerto
+#### Teste de Acerto
 
 Todo feitiço que afeta um alvo involuntário requer um **teste de acerto** do conjurador, usando a perícia associada à sua especialização (Mudra para o Yogi, Pintura para o Pintor, Dança para o Dançarino, etc.), contra a **defesa do alvo**. Não existem testes de resistência no sistema — a única forma de um alvo evitar um feitiço é pela sua defesa.
 
-## Encantamento
-### O que é um Encantamento
+### Encantamento
+#### O que é um Encantamento
 Encantamentos são magias cristalizadas em obras de arte durante o interlúdio. Diferentemente de feitiços — que são construídos e lançados no momento — encantamentos são preparados com antecedência, imbuídos em uma obra pelo encantador, e depois ativados pelo portador em combate ou fora dele. O poder de um encantamento reflete os elementos e domínios do criador **no momento da criação** — uma fotografia de sua maestria naquele instante.
-### Pontos de Encantamento
+#### Pontos de Encantamento
 Toda obra criada durante o interlúdio recebe uma quantidade de **Pontos de Encantamento (P.E.)** baseada no tipo de obra e no **Nível do Especialista (N.E.)** no momento da criação.
 
 | Tipo de Obra                            | Pontos de Encantamento (P.E) | Cargas Padrão | Destruição                                                             |
@@ -240,11 +240,11 @@ Toda obra criada durante o interlúdio recebe uma quantidade de **Pontos de Enca
 _(↑ = aproximar para cima)_
 
 Além disso, para cada recurso extra que você adiciona em uma obra encantada (o número básico de recursos é 2) você escolhe entre; receber +1 carga para sua obra *ou* receber +2 Pontos de Encantamento (P.E)
-### Cargas
+#### Cargas
 Cargas representam quantas vezes o encantamento pode ser ativado. O número padrão de cargas varia por tipo de obra, mas pode ser modificado gastando pontos de encantamento:
 - **+1 carga:** custa **2 pontos de encantamento**
 - **−1 carga:** concede **+2 pontos de encantamento** (mínimo de 1 carga)
-### Ativação de Cargas
+#### Ativação de Cargas
 Por padrão, ativar uma carga consome uma **ação primária** e um custo em PM definido na criação. O encantador pode gastar pontos para alterar o tipo de ação necessária:
 
 | Tipo de Ação           | Custo em Pontos                     |
@@ -255,16 +255,16 @@ Por padrão, ativar uma carga consome uma **ação primária** e um custo em PM 
 | Ação livre (1×/rodada) | 3 pontos                            |
 | Passiva (sempre ativa) | Ver seção de Encantamentos Passivos |
 
-#### Encantamentos Passivos
+##### Encantamentos Passivos
 Caso o efeito do encantamento seja **passivo** (sempre ativo enquanto a obra for portada), o portador pode gastar **1 carga e uma ação livre** para ativá-lo pelo resto da cena, ou desativá-lo da mesma forma. Um encantamento passivo não tem custo de PM por rodada — apenas o custo da carga inicial.
-#### Disparo Automático
+##### Disparo Automático
 O encantador pode configurar um encantamento para disparar automaticamente quando uma condição específica for atendida, definida na criação (ex: "ao receber dano acima de 5", "ao ser derrubado", "ao entrar em alcance pessoal de um inimigo"). Isso custa **1 ponto de encantamento adicional**.
-### Custo em PM
+#### Custo em PM
 Todo encantamento tem um custo em PM pago pelo portador ao ativar uma carga. O custo base é calculado assim:
 **Custo base em PM = Número de pontos de encantamento gastos - 1 (min 0)**
 todos os pontos de encantamento excedentes (não gastos na criação do equipamento) reduzem o custo em PM em 1 (mínimo de 0 PM).
 > **Exemplo:** Um encantamento criado com 3 pontos de encantamento totais tem custo base de 2 PM. se o criador poderia ter gasto 4 pontos de encantamento nessa obra, mas gastou apenas 3, o custo cai para 1 PM.
-### Construindo o Encantamento
+#### Construindo o Encantamento
 #### Passo 1 — Elemento e Domínio Base (Opcional)
 O encantador pode gastar **1 ponto de encantamento** para adicionar um **elemento** ao encantamento, e **1 ponto de encantamento** para adicionar um **domínio**. Isso define o dado base de dano ou cura do encantamento:
 **Dado base = YdX**, onde:
