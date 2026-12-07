@@ -1,0 +1,1 @@
+Nesse suplemento, não usaremos níveis, nem habilidades de especialização.

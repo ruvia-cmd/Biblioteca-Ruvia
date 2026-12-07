@@ -9,8 +9,53 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-n32t",
+      "title": "O Cenário",
+      "file": "cap-02-cap-02-n32t.md"
+    },
+    {
+      "id": "cap-03-ngbc",
+      "title": "Mudança nos Níveis",
+      "file": "cap-03-cap-03-ngbc.md"
+    },
+    {
+      "id": "cap-04-nvw8",
+      "title": "Pontos de Criação de Personagem",
+      "file": "cap-04-cap-04-nvw8.md"
+    },
+    {
+      "id": "cap-05-of49",
+      "title": "Novas Origens",
+      "file": "cap-05-cap-05-of49.md"
+    },
+    {
+      "id": "cap-06-pezc",
+      "title": "Porte Físico",
+      "file": "cap-06-cap-06-pezc.md"
+    },
+    {
+      "id": "cap-07-ugfd",
+      "title": "Novas Ações de Interlúdio",
+      "file": "cap-07-cap-07-ugfd.md"
+    },
+    {
+      "id": "cap-08-xgjp",
+      "title": "Capítulo 8",
+      "file": "cap-08-cap-08-xgjp.md"
+    },
+    {
+      "id": "cap-09-yw17",
+      "title": "Sinápses",
+      "file": "cap-09-cap-09-yw17.md"
+    },
+    {
+      "id": "cap-10-zirz",
+      "title": "Críticos",
+      "file": "cap-10-cap-10-zirz.md"
     }
   ]
 }

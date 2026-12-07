@@ -1,0 +1,8 @@
+- *Descansar:* Passa a Custar 2 Recursos
+- *Treinar Vitalidade:* Passa a conceder um aumento de 1.2x na PV máxima (aproximando para cima)
+- *Treinar Síntese:* Substitui Treinar Energia. Passa a conceder um aumento de 1.2x no PS máximo (aproximando para baixo)
+- *Treinar Perícia:* Passa a Custar 2 Recursos
+- *Ação de Origem* e *Criar Arte*: Removidos
+- *Refinar Equipamentos:* Passa a poder ser usado para consertar e recarregar equipamentos e passa a funcionar em veículos. Passa a Custar 2 Recursos
+- *Treinar Domínio:* é Substituído por *Treinar Maestria:* Gastando 1 Ação de interlúdio e 3 Recursos, Escolha uma Maestria Sinaptíca; você recebe +1 ponto nessa Maestria
+- *Treinar Elemento:* é Substituído por *Treinar Sinápse:* Gastando 1 Ação de interlúdio e 3 Recursos, Escolha uma Meta-Sinápse que ainda não possua a qual cumpra os requisitos; você adquire a meta-sinápse. 
