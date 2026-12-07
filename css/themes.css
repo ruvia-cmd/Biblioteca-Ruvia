@@ -474,31 +474,53 @@ body[data-theme="portadores-milagres"] .rules-table {
   box-shadow: 4px 4px 0 #081812;
 }
 
-/* ==================== EXTRA PRESET: NOVA RÚVIA ==================== */
+/* ==================== 9. NOVA RÚVIA (Arcano Moderno) ==================== */
 body[data-theme="nova-ruvia"] {
   color-scheme: dark;
-  --bg: #080b0c;
-  --bg-pattern: radial-gradient(ellipse at 20% 0%, rgba(30, 154, 174, 0.16), transparent 48%);
-  --surface: #111618;
-  --surface-2: #182023;
-  --paper: #111719;
-  --ink: #eaf2f3;
+  --bg: #05090a;
+  --bg-pattern:
+    radial-gradient(ellipse at 20% 0%, rgba(30, 154, 174, 0.2), transparent 48%),
+    radial-gradient(ellipse at 85% 90%, rgba(17, 65, 74, 0.22), transparent 52%),
+    linear-gradient(180deg, #05090a 0%, #0b1113 55%, #080c0d 100%);
+  --surface: #0b1113;
+  --surface-2: #111a1d;
+  --paper: #0e1619;
+  --ink: #e4f2f3;
   --muted: #98adb2;
-  --accent: #27b4ca;
-  --accent-2: #66d4e6;
+  --accent: #1e9aae;
+  --accent-2: #56c3d4;
   --on-accent: #041316;
-  --border: rgba(39, 180, 202, 0.3);
-  --topbar-bg: rgba(10, 14, 16, 0.94);
-  --topbar-border: rgba(39, 180, 202, 0.4);
-  --drawer-bg: #101618;
+  --border: rgba(30, 154, 174, 0.34);
+  --topbar-bg: rgba(9, 14, 16, 0.94);
+  --topbar-border: rgba(30, 154, 174, 0.42);
+  --drawer-bg: #0d1517;
   --table-head-bg: #12343b;
   --table-head-ink: #dcf7fb;
-  --table-bg: #131b1e;
-  --table-alt: rgba(39, 180, 202, 0.07);
-  --table-border: rgba(39, 180, 202, 0.24);
-  --quote-bg: rgba(39, 180, 202, 0.1);
-  --display-font: "Philosopher", Georgia, serif;
-  --body-font: "Raleway", system-ui, sans-serif;
+  --table-bg: #111a1d;
+  --table-alt: rgba(30, 154, 174, 0.08);
+  --table-border: rgba(30, 154, 174, 0.26);
+  --quote-bg: rgba(30, 154, 174, 0.11);
+  --code-bg: rgba(86, 195, 212, 0.15);
+  --display-font: "Philosopher", "Alegreya", Georgia, serif;
+  --body-font: "Raleway", "Inter", system-ui, sans-serif;
+  --radius: 8px;
+}
+
+body[data-theme="nova-ruvia"] .cover-bg {
+  background:
+    radial-gradient(circle at 50% 45%, rgba(30, 154, 174, 0.22), transparent 55%),
+    radial-gradient(ellipse at bottom, rgba(11, 17, 19, 0.9), transparent 70%);
+}
+
+body[data-theme="nova-ruvia"] .cover-frame {
+  border-color: rgba(30, 154, 174, 0.52);
+  box-shadow: 0 0 36px rgba(30, 154, 174, 0.16), inset 0 0 28px rgba(30, 154, 174, 0.08);
+  background: rgba(8, 14, 16, 0.62);
+}
+
+body[data-theme="nova-ruvia"] .cover-title {
+  color: #e4f2f3;
+  text-shadow: 0 0 24px rgba(30, 154, 174, 0.35);
 }
 
 /* ==================== LIBRARY SHELF CARDS ==================== */
@@ -578,11 +600,11 @@ body[data-theme="nova-ruvia"] {
 }
 
 .book-card[data-card-theme="nova-ruvia"] {
-  --card-bg: linear-gradient(145deg, #132125, #0a1012);
-  --card-ink: #eaf2f3;
-  --card-accent: #27b4ca;
-  --card-border: rgba(39, 180, 202, 0.38);
-  --card-display-font: "Philosopher", Georgia, serif;
+  --card-bg: radial-gradient(ellipse at 18% 0%, rgba(30, 154, 174, 0.2), transparent 55%), linear-gradient(145deg, #111a1d, #05090a);
+  --card-ink: #e4f2f3;
+  --card-accent: #1e9aae;
+  --card-border: rgba(30, 154, 174, 0.42);
+  --card-display-font: "Philosopher", "Alegreya", Georgia, serif;
 }
 
 @media (prefers-reduced-motion: reduce) {

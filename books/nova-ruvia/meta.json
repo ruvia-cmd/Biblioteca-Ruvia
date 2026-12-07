@@ -1,0 +1,16 @@
+{
+  "slug": "nova-ruvia",
+  "title": "Nova Rúvia",
+  "subtitle": "Mundo Contemporâneo, Feitiçaria Moderna, Peças Encantadas, Veículos e Obras Digitais",
+  "kicker": "Suplemento · Arcano Moderno",
+  "theme": "nova-ruvia",
+  "icon": "❖",
+  "description": "Adaptação do universo de Rúvia para tempos modernos: feitiçaria contemporânea, encantamentos modernos, ressonância gravada e veículos arcanos.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

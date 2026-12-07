@@ -894,10 +894,7 @@ button {
   color: var(--muted);
 }
 
-/* Performance for 1,000+ PDF pages */
 .chapter {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 950px;
   scroll-margin-top: calc(var(--header-height) + 28px);
   padding-bottom: 42px;
   margin-bottom: 46px;

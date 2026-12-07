@@ -39,6 +39,8 @@
     searchIndex: [],
     mountedChapters: new Set(),
     renderToken: 0,
+    renderNextIdx: 0,
+    jumpTimer: null,
     isEditorMode: false,
     activeChapterIdx: 0,
     searchTimer: null,
@@ -531,6 +533,7 @@
     const statusEl = $("#readerStatus");
     container.replaceChildren();
     state.mountedChapters.clear();
+    state.renderNextIdx = 0;
 
     if (!state.parsedChapters.length) {
       const empty = document.createElement("p");
@@ -542,7 +545,6 @@
     }
 
     const total = state.parsedChapters.length;
-    let nextIdx = 0;
 
     function mountNextBatch() {
       if (token !== state.renderToken || state.isEditorMode) return;
@@ -550,27 +552,29 @@
       const frag = document.createDocumentFragment();
       const newlyMounted = [];
 
-      while (nextIdx < total) {
-        const pChap = state.parsedChapters[nextIdx];
-        if (!state.mountedChapters.has(nextIdx)) {
-          const sec = createChapterDomSection(pChap);
+      while (state.renderNextIdx < total) {
+        const curIdx = state.renderNextIdx;
+        state.renderNextIdx += 1;
+        if (!state.mountedChapters.has(curIdx)) {
+          const sec = createChapterDomSection(state.parsedChapters[curIdx]);
           frag.appendChild(sec);
-          state.mountedChapters.add(nextIdx);
+          state.mountedChapters.add(curIdx);
           newlyMounted.push(sec);
         }
-        nextIdx += 1;
         // Mount at least 1 chapter immediately, then yield before >14ms frame budget
         if (newlyMounted.length >= 1 && performance.now() - batchStart > 14) {
           break;
         }
       }
 
-      container.appendChild(frag);
-      newlyMounted.forEach((sec) => MD.optimizeAllTables(sec));
+      if (frag.childNodes.length) {
+        container.appendChild(frag);
+        newlyMounted.forEach((sec) => MD.optimizeAllTables(sec));
+      }
 
-      if (nextIdx < total) {
+      if (state.renderNextIdx < total) {
         statusEl.hidden = false;
-        statusEl.textContent = `Renderizando documento extenso (${nextIdx} de ${total} capítulos carregados)...`;
+        statusEl.textContent = `Renderizando documento extenso (${state.renderNextIdx} de ${total} capítulos carregados)...`;
         window.requestAnimationFrame(mountNextBatch);
       } else {
         statusEl.hidden = true;
@@ -580,28 +584,41 @@
     mountNextBatch();
   }
 
-  function ensureChapterMounted(chapterIndex) {
-    if (state.mountedChapters.has(chapterIndex)) return;
-    const pChap = state.parsedChapters[chapterIndex];
-    if (!pChap) return;
+  function ensureChaptersUpTo(targetIndex) {
+    const maxIdx = Math.min(targetIndex, state.parsedChapters.length - 1);
+    if (maxIdx < 0) return;
     const container = $("#book");
-    const sec = createChapterDomSection(pChap);
+    const frag = document.createDocumentFragment();
+    const newlyMounted = [];
 
-    // Insert in chapter order so visual order always matches Sumário
-    let inserted = false;
-    const existingSections = $$("section.chapter", container);
-    for (const existing of existingSections) {
-      const m = existing.id.match(/^chapter-(\d+)$/);
-      if (m && Number(m[1]) - 1 > chapterIndex) {
-        container.insertBefore(sec, existing);
-        inserted = true;
-        break;
-      }
+    for (let i = 0; i <= maxIdx; i++) {
+      if (state.mountedChapters.has(i)) continue;
+      const sec = createChapterDomSection(state.parsedChapters[i]);
+      frag.appendChild(sec);
+      state.mountedChapters.add(i);
+      newlyMounted.push(sec);
     }
-    if (!inserted) container.appendChild(sec);
 
-    state.mountedChapters.add(chapterIndex);
-    MD.optimizeAllTables(sec);
+    if (frag.childNodes.length) {
+      // Append or insert strictly before any higher already-mounted chapter
+      let insertBeforeEl = null;
+      const existingSections = $$("section.chapter", container);
+      for (const existing of existingSections) {
+        const m = existing.id.match(/^chapter-(\d+)$/);
+        if (m && Number(m[1]) - 1 > maxIdx) {
+          insertBeforeEl = existing;
+          break;
+        }
+      }
+      if (insertBeforeEl) container.insertBefore(frag, insertBeforeEl);
+      else container.appendChild(frag);
+
+      newlyMounted.forEach((sec) => MD.optimizeAllTables(sec));
+    }
+
+    if (state.renderNextIdx <= maxIdx) {
+      state.renderNextIdx = maxIdx + 1;
+    }
   }
 
   /* ==================== JUMP & HIGHLIGHT SEARCH WORD ==================== */
@@ -687,12 +704,39 @@
     return firstMark;
   }
 
+  function getHeaderClearance() {
+    const topbar = $("#topbar");
+    const authorBar = $("#authorBookBar");
+    let h = topbar ? topbar.getBoundingClientRect().height : 66;
+    if (authorBar && !authorBar.hidden) {
+      h += authorBar.getBoundingClientRect().height;
+    }
+    return Math.ceil(h + 18);
+  }
+
+  function computeExactTargetScrollY(scrollTarget, clearance, centerInView) {
+    const rect = scrollTarget.getBoundingClientRect();
+    const maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    let desiredTop;
+    if (centerInView) {
+      const centerOffset = Math.max(
+        clearance,
+        Math.round((window.innerHeight - Math.min(rect.height, window.innerHeight * 0.5)) / 2)
+      );
+      desiredTop = rect.top + window.scrollY - centerOffset;
+    } else {
+      desiredTop = rect.top + window.scrollY - clearance;
+    }
+    return Math.min(maxY, Math.max(0, Math.round(desiredTop)));
+  }
+
   function jumpToChapterOrBlock(chapterIndex, elementId, highlightQuery) {
     if (state.isEditorMode) {
       state.isEditorMode = false;
       syncEditorOrReaderMode();
     }
-    ensureChapterMounted(chapterIndex);
+    window.clearTimeout(state.jumpTimer);
+    ensureChaptersUpTo(chapterIndex);
     clearActiveHighlight();
 
     const targetEl = document.getElementById(elementId);
@@ -702,13 +746,32 @@
     state.activeTargetEl = targetEl;
 
     let scrollTarget = targetEl;
+    const isCentered = !!highlightQuery;
     if (highlightQuery) {
       const firstMark = highlightTermInElement(targetEl, highlightQuery);
       if (firstMark) scrollTarget = firstMark;
     }
 
-    scrollTarget.scrollIntoView({ behavior: "smooth", block: "center" });
     MD.optimizeAllTables(targetEl.closest(".chapter") || targetEl);
+
+    const clearance = getHeaderClearance();
+    const targetY = computeExactTargetScrollY(scrollTarget, clearance, isCentered);
+    const distance = Math.abs(targetY - window.scrollY);
+    const useInstant = distance > 2200;
+
+    window.scrollTo({
+      top: targetY,
+      behavior: useInstant ? "instant" : "smooth",
+    });
+
+    // Double-check exact landing after layout/smooth scroll finishes
+    state.jumpTimer = window.setTimeout(() => {
+      if (!document.body.contains(scrollTarget)) return;
+      const finalY = computeExactTargetScrollY(scrollTarget, getHeaderClearance(), isCentered);
+      if (Math.abs(finalY - window.scrollY) > 6) {
+        window.scrollTo({ top: finalY, behavior: "instant" });
+      }
+    }, useInstant ? 40 : 480);
   }
 
   /* ==================== IN-PAGE SEARCH ==================== */
