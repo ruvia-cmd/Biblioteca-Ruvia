@@ -43,7 +43,7 @@ As 100 Características se dividem em quatro grupos:
 - **25 vinculadas a Transformação** — escalam pelo valor investido em Transformação (a maioria delas, mas não todas, exige Forma Elemental ativa para funcionar)
 - **25 sem Domínio específico** — escalam por nível de personagem ou atributo, como habilidades de Especialização
 Nenhuma Característica é um feitiço isolado e autocontido: todas elas modificam, ampliam ou concedem novas opções sobre o Ataque de Condução base, sobre a Forma Elemental, ou sobre a utilidade geral do Condutor dentro e fora de combate.
-# Características de Condução — Grupo Invocação
+## Características de Condução — Grupo Invocação
 _Invocação é a força bruta da Condução — o quanto de dano, impacto e potência pura o Condutor consegue arrancar de si mesmo. 
 
 | Nome                     | Descrição                                                                                                                                                                                                                                                                                                                                                                         |
@@ -70,7 +70,7 @@ _Invocação é a força bruta da Condução — o quanto de dano, impacto e pot
 | Marca da Ruína           | Como ação secundária, gastando 3PE, marque um alvo em alcance curto. O próximo Ataque de Condução de qualquer aliado que não você contra ele recebe bônus de dano igual ao seu valor de Invocação.                                                                                                                                                                                |
 | Mestre-Invocador         | Ao utilizar outro domínio juntamente a invocação em um ataque de condução, o qual tenha um valor menor que o de sua invocação, você pode pagar a diferença entre os dois como PE para utilizar o valor de sua invocação no lugar                                                                                                                                                  |
 | Invocar e Recobrir       | Sempre que realizar um ataque físico armado ou desarmado contra um alvo, você pode aumentar o dano do ataque em +1 dado do mesmo tipo para cada ponto de invocação que possuir, pagando 2PE para cada ponto de invocação que possuir.                                                                                                                                             |
-# Características de Condução — Grupo Manipulação
+## Características de Condução — Grupo Manipulação
 _Manipulação determina o alcance de toda a força que o Condutor consegue projetar — e, além disso, sua habilidade de redirecionar, reposicionar e controlar o espaço ao seu redor.
 
 | Nome                      | Descrição                                                                                                                                                                                                                                                                                                                                         |
@@ -100,7 +100,7 @@ _Manipulação determina o alcance de toda a força que o Condutor consegue proj
 | Golpe Sustentado          | Sempre que causar um efeito de dano contínuo em um alvo inimigo, o efeito tem sua duração básica estendida em uma rodada para cada ponto no domínio de manipulação                                                                                                                                                                                |
 | Mestre-Manipulador        | Ao utilizar outro domínio juntamente a manipulação em um ataque de condução, o qual tenha um valor menor que o de sua manipulação, você pode pagar a diferença entre os dois como PE para utilizar o valor de sua manipulação no lugar                                                                                                            |
 | Amplitude Máxima          | Ao realizar um Ataque de Condução em área ou multialvo, trate seu valor de Manipulação como 3 ponto maior, exclusivamente para calcular o alcance e o tamanho da área desse ataque.                                                                                                                                                               |
-# Características de Condução — Grupo Transformação
+## Características de Condução — Grupo Transformação
 
 _Transformação é o domínio mais íntimo da Condução — não projeta força para fora, mas remodela o próprio Condutor. Apenas uma pequena parte exige a Forma Elemental ativa, indicado explicitamente em cada uma delas._
 
@@ -132,7 +132,7 @@ _Transformação é o domínio mais íntimo da Condução — não projeta forç
 | Estabilidade Absoluta     | Passiva. Você não pode ser derrubado, empurrado ou puxado contra a sua vontade por efeitos que não provenham de habilidades de condução.                                                                                                                                                                                                  |
 | Recomposição              | Reação. Quando reduzido a 0PV enquanto em Forma Elemental, gaste todo o PE restante (mínimo igual ao seu valor de Transformação) para se recompor imediatamente com 1PV para cada ponto de transformação, ao invés de cair. Utilizável uma vez entre descansos completos.                                                                 |
 | Mestre-Transformador      | Ao utilizar outro domínio juntamente a Transformação em um ataque de condução, o qual tenha um valor menor que o de sua Transformação, você pode pagar a diferença entre os dois como PE para utilizar o valor de sua Transformação no lugar                                                                                              |
-# Características de Condução — Grupo Sem Domínio
+## Características de Condução — Grupo Sem Domínio
 _Nem toda expressão da Condução vem de dano, alcance ou transformação corporal. Este último grupo reúne identidade, instinto, cultura e utilidade — características que fazem de cada Condutor uma pessoa, não só uma arma. Escalam por nível de personagem ou atributo, como habilidades de Especialização._
 
 | Nome                             | Descrição                                                                                                                                                                                                                                                                              |
