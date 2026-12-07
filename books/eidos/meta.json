@@ -9,8 +9,73 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-a5gm",
+      "title": "O Mundo",
+      "file": "cap-02-cap-02-a5gm.md"
+    },
+    {
+      "id": "cap-03-b50p",
+      "title": "Criação de Personagem",
+      "file": "cap-03-cap-03-b50p.md"
+    },
+    {
+      "id": "cap-04-bqx5",
+      "title": "Perícias e Status",
+      "file": "cap-04-cap-04-bqx5.md"
+    },
+    {
+      "id": "cap-05-ct8b",
+      "title": "Origens",
+      "file": "cap-05-cap-05-ct8b.md"
+    },
+    {
+      "id": "cap-06-d7ye",
+      "title": "Psions e CAD's",
+      "file": "cap-06-cap-06-d7ye.md"
+    },
+    {
+      "id": "cap-07-dxcw",
+      "title": "Programação de Magias",
+      "file": "cap-07-cap-07-dxcw.md"
+    },
+    {
+      "id": "cap-08-eqkp",
+      "title": "Magia Clássica",
+      "file": "cap-08-cap-08-eqkp.md"
+    },
+    {
+      "id": "cap-09-fnlp",
+      "title": "Espíritos e Familiares",
+      "file": "cap-09-cap-09-fnlp.md"
+    },
+    {
+      "id": "cap-10-gnz3",
+      "title": "Vida Universitária",
+      "file": "cap-10-cap-10-gnz3.md"
+    },
+    {
+      "id": "cap-11-hfcg",
+      "title": "Ações de Interlúdio",
+      "file": "cap-11-cap-11-hfcg.md"
+    },
+    {
+      "id": "cap-12-hyq3",
+      "title": "Itens",
+      "file": "cap-12-cap-12-hyq3.md"
+    },
+    {
+      "id": "cap-13-ilpm",
+      "title": "Veículos",
+      "file": "cap-13-cap-13-ilpm.md"
+    },
+    {
+      "id": "cap-14-jddg",
+      "title": "O Narrador",
+      "file": "cap-14-cap-14-jddg.md"
     }
   ]
 }
