@@ -9,8 +9,98 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-w6lj",
+      "title": "A  Cidade",
+      "file": "cap-02-cap-02-w6lj.md"
+    },
+    {
+      "id": "cap-03-x1y7",
+      "title": "Criação de Personagem",
+      "file": "cap-03-cap-03-x1y7.md"
+    },
+    {
+      "id": "cap-04-xnmt",
+      "title": "Perícias",
+      "file": "cap-04-cap-04-xnmt.md"
+    },
+    {
+      "id": "cap-05-y1fl",
+      "title": "Origens",
+      "file": "cap-05-cap-05-y1fl.md"
+    },
+    {
+      "id": "cap-06-yjcp",
+      "title": "Habilidades",
+      "file": "cap-06-cap-06-yjcp.md"
+    },
+    {
+      "id": "cap-07-z7ir",
+      "title": "Vantagens",
+      "file": "cap-07-cap-07-z7ir.md"
+    },
+    {
+      "id": "cap-08-zo87",
+      "title": "Talentos",
+      "file": "cap-08-cap-08-zo87.md"
+    },
+    {
+      "id": "cap-09-012r",
+      "title": "Implantes Cibernéticos",
+      "file": "cap-09-cap-09-012r.md"
+    },
+    {
+      "id": "cap-10-0o4j",
+      "title": "NetRunning",
+      "file": "cap-10-cap-10-0o4j.md"
+    },
+    {
+      "id": "cap-11-19b3",
+      "title": "Combate",
+      "file": "cap-11-cap-11-19b3.md"
+    },
+    {
+      "id": "cap-12-1prx",
+      "title": "Itens",
+      "file": "cap-12-cap-12-1prx.md"
+    },
+    {
+      "id": "cap-13-27yz",
+      "title": "Veículos",
+      "file": "cap-13-cap-13-27yz.md"
+    },
+    {
+      "id": "cap-14-2n2l",
+      "title": "Contratos e Reputação",
+      "file": "cap-14-cap-14-2n2l.md"
+    },
+    {
+      "id": "cap-15-33oz",
+      "title": "BrainDance",
+      "file": "cap-15-cap-15-33oz.md"
+    },
+    {
+      "id": "cap-16-3oup",
+      "title": "Interlúdios",
+      "file": "cap-16-cap-16-3oup.md"
+    },
+    {
+      "id": "cap-17-4h7d",
+      "title": "Bestiário",
+      "file": "cap-17-cap-17-4h7d.md"
+    },
+    {
+      "id": "cap-18-6u4b",
+      "title": "Guia do Narrador",
+      "file": "cap-18-cap-18-6u4b.md"
+    },
+    {
+      "id": "cap-19-7t5c",
+      "title": "Apêndices",
+      "file": "cap-19-cap-19-7t5c.md"
     }
   ]
 }
