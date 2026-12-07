@@ -9,8 +9,78 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-cnp7",
+      "title": "Atributos, Perícias e Status",
+      "file": "cap-02-cap-02-cnp7.md"
+    },
+    {
+      "id": "cap-03-e85u",
+      "title": "Origens",
+      "file": "cap-03-cap-03-e85u.md"
+    },
+    {
+      "id": "cap-04-f9lf",
+      "title": "Aspecto Elemental",
+      "file": "cap-04-cap-04-f9lf.md"
+    },
+    {
+      "id": "cap-05-g5er",
+      "title": "Especializações",
+      "file": "cap-05-cap-05-g5er.md"
+    },
+    {
+      "id": "cap-06-hbxx",
+      "title": "Iluminação",
+      "file": "cap-06-cap-06-hbxx.md"
+    },
+    {
+      "id": "cap-07-hzhh",
+      "title": "Ações de Interlúdio",
+      "file": "cap-07-cap-07-hzhh.md"
+    },
+    {
+      "id": "cap-08-iy8j",
+      "title": "Itens",
+      "file": "cap-08-cap-08-iy8j.md"
+    },
+    {
+      "id": "cap-09-jzst",
+      "title": "Magias",
+      "file": "cap-09-cap-09-jzst.md"
+    },
+    {
+      "id": "cap-10-ky5b",
+      "title": "Efeitos",
+      "file": "cap-10-cap-10-ky5b.md"
+    },
+    {
+      "id": "cap-11-mlt2",
+      "title": "Combate",
+      "file": "cap-11-cap-11-mlt2.md"
+    },
+    {
+      "id": "cap-12-no69",
+      "title": "Aliados",
+      "file": "cap-12-cap-12-no69.md"
+    },
+    {
+      "id": "cap-13-p8qx",
+      "title": "Jornadas e Viagens",
+      "file": "cap-13-cap-13-p8qx.md"
+    },
+    {
+      "id": "cap-14-pukz",
+      "title": "O Narrador",
+      "file": "cap-14-cap-14-pukz.md"
+    },
+    {
+      "id": "cap-15-qldq",
+      "title": "O Mundo",
+      "file": "cap-15-cap-15-qldq.md"
     }
   ]
 }
