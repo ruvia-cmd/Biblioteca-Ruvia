@@ -9,8 +9,68 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-b9lf",
+      "title": "O Mundo",
+      "file": "cap-02-cap-02-b9lf.md"
+    },
+    {
+      "id": "cap-03-clgp",
+      "title": "Criação de Personagem",
+      "file": "cap-03-cap-03-clgp.md"
+    },
+    {
+      "id": "cap-04-dmyr",
+      "title": "Origens",
+      "file": "cap-04-cap-04-dmyr.md"
+    },
+    {
+      "id": "cap-05-e0fx",
+      "title": "Perícias",
+      "file": "cap-05-cap-05-e0fx.md"
+    },
+    {
+      "id": "cap-06-enrt",
+      "title": "Talentos",
+      "file": "cap-06-cap-06-enrt.md"
+    },
+    {
+      "id": "cap-07-f5kg",
+      "title": "Milagres e Dons",
+      "file": "cap-07-cap-07-f5kg.md"
+    },
+    {
+      "id": "cap-08-g46x",
+      "title": "Combate",
+      "file": "cap-08-cap-08-g46x.md"
+    },
+    {
+      "id": "cap-09-hcmo",
+      "title": "Equipes",
+      "file": "cap-09-cap-09-hcmo.md"
+    },
+    {
+      "id": "cap-10-liel",
+      "title": "Interlúdios",
+      "file": "cap-10-cap-10-liel.md"
+    },
+    {
+      "id": "cap-11-mtxd",
+      "title": "Itens",
+      "file": "cap-11-cap-11-mtxd.md"
+    },
+    {
+      "id": "cap-12-pnub",
+      "title": "Vilões e Ameaças",
+      "file": "cap-12-cap-12-pnub.md"
+    },
+    {
+      "id": "cap-13-qgxg",
+      "title": "Guia do Narrador",
+      "file": "cap-13-cap-13-qgxg.md"
     }
   ]
 }
