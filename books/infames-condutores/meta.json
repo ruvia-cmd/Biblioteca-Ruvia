@@ -9,8 +9,58 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-1c17",
+      "title": "O Cenário",
+      "file": "cap-02-cap-02-1c17.md"
+    },
+    {
+      "id": "cap-03-1q6k",
+      "title": "Criação de Personagem",
+      "file": "cap-03-cap-03-1q6k.md"
+    },
+    {
+      "id": "cap-04-23il",
+      "title": "As Sete Origens",
+      "file": "cap-04-cap-04-23il.md"
+    },
+    {
+      "id": "cap-05-2iua",
+      "title": "Novas Especializações",
+      "file": "cap-05-cap-05-2iua.md"
+    },
+    {
+      "id": "cap-06-31gm",
+      "title": "Condução",
+      "file": "cap-06-cap-06-31gm.md"
+    },
+    {
+      "id": "cap-07-3nr4",
+      "title": "Não-Condutores",
+      "file": "cap-07-cap-07-3nr4.md"
+    },
+    {
+      "id": "cap-08-42fm",
+      "title": "Balança Kármica",
+      "file": "cap-08-cap-08-42fm.md"
+    },
+    {
+      "id": "cap-09-4jri",
+      "title": "Ações de Interlúdio",
+      "file": "cap-09-cap-09-4jri.md"
+    },
+    {
+      "id": "cap-10-4xzt",
+      "title": "Veículos",
+      "file": "cap-10-cap-10-4xzt.md"
+    },
+    {
+      "id": "cap-11-5ffk",
+      "title": "Itens",
+      "file": "cap-11-cap-11-5ffk.md"
     }
   ]
 }

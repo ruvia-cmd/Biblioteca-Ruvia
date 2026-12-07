@@ -1,0 +1,26 @@
+Nem toda alma em Nova-Rúvia desperta. Para cada pessoa que descobre, num acidente, ritual ou golpe do acaso, que pode canalizar uma força elemental através do próprio corpo, existem milhares que nunca vão sentir essa centelha — e que, ainda assim, sobrevivem, prosperam e às vezes se tornam mais perigosas que qualquer Condutor.
+Um Não-Condutor não é um personagem incompleto. É alguém que compensou a ausência de poder bruto com outra coisa: talento afiado, reflexos impecáveis, uma rede de contatos implacável, ou simplesmente a disciplina de se tornar excelente no que já sabia fazer antes da cidade começar a produzir gente capaz de virar fumaça ou eletricidade pura. Em uma mesa de Infames Condutores, jogar um Não-Condutor é uma escolha temática tão válida quanto jogar um Condutor — e este capítulo garante que ela seja tão mecanicamente sólida quanto.
+### Criação de um Não-Condutor
+Um Não-Condutor segue exatamente o mesmo processo de criação de personagem do Capítulo 3 — atributos, Origem, Especialização, Talentos e equipamento —, com uma única omissão: ele nunca escolhe uma Condução, e não possui Domínios, Ataque de Condução, Forma Elemental ou Características de Condução em nenhum momento da progressão.
+Em compensação, ele recebe os seguintes ajustes, válidos por toda a progressão de nível 1 a 10:
+**Vitalidade e Energia.** Um Não-Condutor recebe **+2PV e +1PE por nível**, além dos valores normais concedidos por sua Origem — refletindo o investimento adicional que ele fez no próprio corpo e na própria resiliência, na ausência de poder elemental para se apoiar.
+**Riqueza.** Um Não-Condutor recebe **+50 Rúbios por nível**, além de qualquer Rúbio ganho normalmente durante a campanha — equipamento, contatos e recursos materiais substituem, em parte, o que a Condução supriria de outra forma.
+**Ações de Interlúdio.** Um Não-Condutor recebe **+1 Ação de Interlúdio por interlúdio**, em relação à progressão padrão do Capítulo 3 (base 3 ao invés de 2, chegando a 6 no nível 10 ao invés de 5, mantendo os mesmos marcos de crescimento nos níveis 4, 7 e 10).
+**Especialização Reforçada.** Sempre que a progressão normal concederia uma nova Característica de Condução — 5 no nível 1, e +1 a cada nível par (2, 4, 6, 8, 10) —, um Não-Condutor recebe, no lugar, **uma nova habilidade de Especialização** adicional, escolhida livremente da lista de sua Especialização. Isso significa que, ao final da progressão, um Não-Condutor terá acesso a um número significativamente maior de habilidades de sua própria Especialização do que um Condutor, refletindo sua maestria mais profunda naquilo que já sabia fazer.
+_Exceção: um Não-Condutor não pode escolher nenhuma habilidade da Especialização Conduíte através dessa progressão reforçada (nem de nenhuma outra forma), a menos que uma habilidade específica diga explicitamente o contrário — Conduíte pressupõe a existência de uma Condução para funcionar._
+**Força de Vontade em Testes.** Ao realizar qualquer teste, um Não-Condutor pode optar por gastar uma quantidade de PE de até seu nível de personagem, recebendo um bônus fixo igual à metade do PE gasto (arredondando para cima) somado ao resultado do teste. Essa é a principal ferramenta de versatilidade do Não-Condutor: onde o Condutor investe PE quase exclusivamente em Ataques de Condução, o Não-Condutor pode aplicá-lo em qualquer teste — social, físico, mental — como pura determinação bruta.
+_Exemplo: Um Não-Condutor de nível 6 pode gastar até 6PE em um único teste. Gastando os 6, ele recebe +3 fixo no resultado (metade de 6, arredondado para cima)._
+**Fontes de Condução.** Um Não-Condutor não pode utilizar Fontes de Condução para recuperar PE, já que essas fontes respondem apenas a quem carrega uma Condução ativa. Ele recupera PE normalmente através da ação de interlúdio de descanso, como qualquer personagem.
+**Balança Kármica.** Um Não-Condutor recebe automaticamente **1 ponto de Karma do tipo de sua escolha** (Bom ou Ruim) a cada interlúdio, independentemente de gatilhos narrativos — refletindo o fato de que, mesmo sem poder elemental, cada escolha que ele faz em Nova-Rúvia ainda pesa sobre quem ele está se tornando. _(Regras completas da Balança Kármica no Capítulo 8.)_
+### Resumo Comparativo
+
+| Aspecto              | Condutor                               | Não-Condutor                            |
+| -------------------- | -------------------------------------- | --------------------------------------- |
+| Vitalidade por nível | Base + Origem                          | Base + Origem **+2PV por nível**        |
+| Energia por nível    | Base + Origem                          | Base + Origem **+1PE por nível**        |
+| Rúbios por nível     | —                                      | **+50**                                 |
+| Ações de Interlúdio  | 2 base (+1 níveis 4/7/10)              | 3 base (+1 níveis 4/7/10)               |
+| Progressão especial  | Domínios + Características de Condução | Habilidades de Especialização extras    |
+| Uso de PE em testes  | Não previsto por padrão                | Até seu nível em PE, +metade como bônus |
+| Fontes de Condução   | Recuperam PE                           | Não podem ser usadas                    |
+| Karma por interlúdio | Por gatilho (narrativo/Narrador)       | **1 garantido**, tipo à escolha         |
