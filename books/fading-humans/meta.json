@@ -1,0 +1,16 @@
+{
+  "slug": "fading-humans",
+  "title": "Fading Humans",
+  "subtitle": "Sobrevivência Pós-Colapso, Mutações, Esporos e Sobreviventes de um Mundo em Ruínas",
+  "kicker": "Suplemento · Sobrevivência & Anomalias",
+  "theme": "fading-humans",
+  "icon": "☣",
+  "description": "Manual de horror de sobrevivência, anomalias biológicas e criação de gadgets improvisados em terras devastadas.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

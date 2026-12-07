@@ -1,0 +1,593 @@
+/* ==================== HUB THEME (BIBLIOTECA HOME) ==================== */
+body[data-theme="hub"] {
+  --bg: #0c0c10;
+  --bg-pattern:
+    radial-gradient(ellipse at 18% 0%, rgba(181, 142, 88, 0.14), transparent 46%),
+    radial-gradient(ellipse at 85% 15%, rgba(75, 231, 255, 0.08), transparent 44%),
+    radial-gradient(ellipse at 50% 100%, rgba(123, 23, 18, 0.14), transparent 55%);
+  --surface: #15151b;
+  --surface-2: #1d1d26;
+  --paper: #16161d;
+  --ink: #eee8dc;
+  --muted: #a9a295;
+  --accent: #e0b861;
+  --accent-2: #f4d68c;
+  --on-accent: #171106;
+  --border: rgba(224, 184, 97, 0.28);
+  --topbar-bg: rgba(13, 13, 18, 0.92);
+  --topbar-border: rgba(224, 184, 97, 0.3);
+  --drawer-bg: #15151c;
+  --display-font: "Cinzel", Georgia, serif;
+  --body-font: "Plus Jakarta Sans", system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+/* ==================== 1. LIVRO BASE (D&D 5e / Pergaminho) ==================== */
+body[data-theme="livro-base"] {
+  color-scheme: light;
+  --bg: #dcc28a;
+  --bg-pattern:
+    radial-gradient(circle at top, rgba(255, 247, 219, 0.94), rgba(218, 187, 124, 0.72)),
+    linear-gradient(90deg, rgba(83, 43, 15, 0.13), transparent 18%, transparent 82%, rgba(83, 43, 15, 0.13)),
+    repeating-linear-gradient(25deg, rgba(70, 42, 16, 0.04) 0 1px, transparent 1px 22px);
+  --surface: #fff7e2;
+  --surface-2: #f3e2bb;
+  --paper: #fbf3dc;
+  --ink: #26170b;
+  --muted: #5f4328;
+  --accent: #7b1712;
+  --accent-2: #9b221b;
+  --on-accent: #fff7dc;
+  --border: rgba(123, 23, 18, 0.34);
+  --topbar-bg: rgba(244, 226, 186, 0.94);
+  --topbar-border: rgba(123, 23, 18, 0.55);
+  --drawer-bg: #f3e1b7;
+  --table-head-bg: #6f160f;
+  --table-head-ink: #fff8df;
+  --table-bg: rgba(255, 247, 226, 0.9);
+  --table-alt: rgba(183, 131, 44, 0.11);
+  --table-border: rgba(123, 23, 18, 0.24);
+  --quote-bg: rgba(183, 131, 44, 0.14);
+  --code-bg: rgba(123, 23, 18, 0.1);
+  --display-font: "Cinzel", Georgia, serif;
+  --body-font: "Alegreya", "Spectral", Georgia, serif;
+  --radius: 4px;
+}
+
+body[data-theme="livro-base"] .book {
+  background:
+    linear-gradient(90deg, rgba(107, 57, 17, 0.09), transparent 7%, transparent 93%, rgba(107, 57, 17, 0.09)),
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.5), transparent 24%),
+    #fbf3dc;
+  box-shadow: 0 22px 55px rgba(62, 34, 10, 0.25), inset 0 0 42px rgba(132, 78, 25, 0.14);
+}
+
+body[data-theme="livro-base"] .cover {
+  background: #201005;
+  color: #f8df9b;
+}
+
+body[data-theme="livro-base"] .cover-bg {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(183, 131, 44, 0.28), transparent 55%),
+    radial-gradient(ellipse at center, rgba(123, 23, 18, 0.45), rgba(18, 8, 3, 0.96));
+}
+
+body[data-theme="livro-base"] .cover-frame {
+  border: 7px double rgba(238, 194, 91, 0.88);
+  background: rgba(48, 20, 6, 0.52);
+  box-shadow: inset 0 0 0 2px rgba(88, 35, 13, 0.86), 0 24px 70px rgba(0, 0, 0, 0.55);
+}
+
+body[data-theme="livro-base"] .cover-kicker { color: #fff1bf; }
+body[data-theme="livro-base"] .cover-title {
+  color: #ffdf82;
+  text-shadow: 0 5px 0 rgba(55, 12, 8, 0.82), 0 0 28px rgba(255, 201, 76, 0.35);
+}
+body[data-theme="livro-base"] .cover-subtitle { color: #f6e7be; }
+body[data-theme="livro-base"] .cover-cta.secondary { color: #ffdf82; border-color: rgba(255, 223, 130, 0.6); }
+
+body[data-theme="livro-base"] .heading-level-2,
+body[data-theme="livro-base"] .chapter-heading {
+  border-bottom-color: #b7832c;
+}
+
+/* ==================== 2. AD ASTRA (Space Opera · Edge of Eternities MTG) ==================== */
+body[data-theme="ad-astra"] {
+  color-scheme: dark;
+  --bg: #040714;
+  --bg-pattern:
+    radial-gradient(1.5px 1.5px at 10% 18%, rgba(255, 255, 255, 0.85) 50%, transparent 52%),
+    radial-gradient(1px 1px at 26% 72%, rgba(167, 139, 250, 0.85) 50%, transparent 52%),
+    radial-gradient(2px 2px at 48% 28%, rgba(98, 228, 255, 0.85) 50%, transparent 52%),
+    radial-gradient(1px 1px at 72% 44%, rgba(242, 201, 109, 0.85) 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 88% 16%, rgba(255, 255, 255, 0.85) 50%, transparent 52%),
+    radial-gradient(1px 1px at 82% 84%, rgba(98, 228, 255, 0.75) 50%, transparent 52%),
+    radial-gradient(ellipse at 20% 0%, rgba(76, 29, 149, 0.32), transparent 50%),
+    radial-gradient(ellipse at 85% 20%, rgba(14, 116, 144, 0.25), transparent 46%),
+    linear-gradient(180deg, #040714 0%, #090f28 55%, #060918 100%);
+  --surface: rgba(11, 20, 44, 0.94);
+  --surface-2: rgba(17, 30, 62, 0.94);
+  --paper: rgba(9, 16, 36, 0.92);
+  --ink: #eef7ff;
+  --muted: #93b5d6;
+  --accent: #62e4ff;
+  --accent-2: #f2c96d;
+  --on-accent: #03101c;
+  --border: rgba(98, 228, 255, 0.3);
+  --topbar-bg: rgba(5, 10, 24, 0.92);
+  --topbar-border: rgba(242, 201, 109, 0.36);
+  --drawer-bg: #081024;
+  --table-head-bg: linear-gradient(135deg, #162854, #28194e);
+  --table-head-ink: #b8f3ff;
+  --table-bg: rgba(10, 19, 42, 0.9);
+  --table-alt: rgba(167, 139, 250, 0.07);
+  --table-border: rgba(98, 228, 255, 0.24);
+  --quote-bg: rgba(98, 228, 255, 0.08);
+  --code-bg: rgba(167, 139, 250, 0.16);
+  --display-font: "Orbitron", system-ui, sans-serif;
+  --body-font: "Exo 2", system-ui, sans-serif;
+  --radius: 10px;
+}
+
+body[data-theme="ad-astra"] .cover-bg {
+  background:
+    radial-gradient(circle at 50% 45%, rgba(242, 201, 109, 0.18), transparent 45%),
+    radial-gradient(ellipse at 30% 25%, rgba(139, 92, 246, 0.36), transparent 55%),
+    radial-gradient(ellipse at 75% 75%, rgba(56, 189, 248, 0.26), transparent 55%);
+}
+
+body[data-theme="ad-astra"] .cover-frame {
+  border: 2px solid rgba(242, 201, 109, 0.65);
+  box-shadow: 0 0 42px rgba(98, 228, 255, 0.18), inset 0 0 32px rgba(139, 92, 246, 0.2);
+}
+
+body[data-theme="ad-astra"] .cover-title {
+  color: #f4f9ff;
+  text-shadow: 0 0 28px rgba(98, 228, 255, 0.45), 0 0 10px rgba(242, 201, 109, 0.35);
+}
+
+body[data-theme="ad-astra"] .rules-table th {
+  background: #172750;
+  border-bottom: 2px solid #f2c96d;
+}
+
+/* ==================== 3. EIDOS (Magia Futurista) ==================== */
+body[data-theme="eidos"] {
+  color-scheme: dark;
+  --bg: #10131c;
+  --bg-pattern:
+    radial-gradient(ellipse at 12% 0%, rgba(91, 69, 143, 0.24), transparent 45%),
+    radial-gradient(ellipse at 88% 18%, rgba(39, 86, 91, 0.18), transparent 40%),
+    linear-gradient(180deg, #10131c 0%, #141724 100%);
+  --surface: #181d29;
+  --surface-2: #202737;
+  --paper: #161a26;
+  --ink: #ebe8f5;
+  --muted: #a7a1be;
+  --accent: #bba8ff;
+  --accent-2: #64d5d9;
+  --on-accent: #141022;
+  --border: rgba(182, 162, 246, 0.26);
+  --topbar-bg: rgba(16, 19, 28, 0.92);
+  --topbar-border: rgba(182, 162, 246, 0.32);
+  --drawer-bg: #151925;
+  --table-head-bg: #26213d;
+  --table-head-ink: #e8e0ff;
+  --table-bg: rgba(24, 29, 41, 0.92);
+  --table-alt: rgba(182, 162, 246, 0.06);
+  --table-border: rgba(182, 162, 246, 0.22);
+  --quote-bg: rgba(182, 162, 246, 0.09);
+  --code-bg: rgba(100, 213, 217, 0.14);
+  --display-font: "Space Grotesk", system-ui, sans-serif;
+  --body-font: "IBM Plex Sans", system-ui, sans-serif;
+  --mono-font: "IBM Plex Mono", monospace;
+  --radius: 10px;
+}
+
+body[data-theme="eidos"] .cover-bg {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(182, 162, 246, 0.16), transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Ccircle cx='120' cy='120' r='96' fill='none' stroke='%23b6a2f6' stroke-opacity='.12' stroke-width='1'/%3E%3Cpolygon points='120,24 204,168 36,168' fill='none' stroke='%2364d5d9' stroke-opacity='.1' stroke-width='1'/%3E%3C/svg%3E") center / 340px no-repeat;
+}
+
+body[data-theme="eidos"] .cover-title {
+  color: #ebe8f5;
+  text-shadow: 0 0 26px rgba(182, 162, 246, 0.38);
+}
+
+/* ==================== 4. FADING HUMANS (Once Human / Remnant / TLOU) ==================== */
+body[data-theme="fading-humans"] {
+  color-scheme: dark;
+  --bg: #16080d;
+  --bg-pattern:
+    radial-gradient(ellipse at 50% 0%, rgba(64, 21, 31, 0.85), transparent 62%),
+    radial-gradient(ellipse at 85% 10%, rgba(185, 163, 230, 0.14), transparent 46%),
+    radial-gradient(ellipse at 10% 95%, rgba(127, 29, 29, 0.28), transparent 55%),
+    #16080d;
+  --surface: #220e16;
+  --surface-2: #2d141e;
+  --paper: #1d0c13;
+  --ink: #f8e9f0;
+  --muted: #cba6b9;
+  --accent: #ee8fb6;
+  --accent-2: #f0b46a;
+  --on-accent: #1b0910;
+  --border: rgba(185, 163, 230, 0.26);
+  --topbar-bg: rgba(24, 9, 14, 0.93);
+  --topbar-border: rgba(238, 143, 182, 0.34);
+  --drawer-bg: #1c0b12;
+  --table-head-bg: #3b1724;
+  --table-head-ink: #ffeef5;
+  --table-bg: rgba(34, 14, 22, 0.92);
+  --table-alt: rgba(238, 143, 182, 0.06);
+  --table-border: rgba(238, 143, 182, 0.22);
+  --quote-bg: rgba(240, 180, 106, 0.08);
+  --code-bg: rgba(238, 143, 182, 0.14);
+  --display-font: "IM Fell English", "Cormorant Garamond", Georgia, serif;
+  --body-font: "Mulish", system-ui, sans-serif;
+  --radius: 6px;
+}
+
+body[data-theme="fading-humans"] .cover-bg {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(238, 143, 182, 0.16), transparent 55%),
+    radial-gradient(ellipse at bottom, rgba(127, 29, 29, 0.35), transparent 65%);
+}
+
+body[data-theme="fading-humans"] .cover-frame {
+  border-color: rgba(238, 143, 182, 0.42);
+  background: rgba(22, 8, 13, 0.56);
+}
+
+/* ==================== 5. INFAMES CONDUTORES (InFamous Second Son) ==================== */
+body[data-theme="infames-condutores"] {
+  color-scheme: dark;
+  --bg: #050506;
+  --bg-pattern:
+    radial-gradient(ellipse at 12% 10%, rgba(239, 59, 71, 0.16), transparent 42%),
+    radial-gradient(ellipse at 88% 85%, rgba(56, 189, 248, 0.14), transparent 44%),
+    repeating-linear-gradient(-35deg, rgba(255, 255, 255, 0.015) 0 2px, transparent 2px 14px),
+    radial-gradient(ellipse at center, #141518, #040405 74%);
+  --surface: #121316;
+  --surface-2: #1b1d22;
+  --paper: #101114;
+  --ink: #f5f5f7;
+  --muted: #a1a6b0;
+  --accent: #f5f5f5;
+  --accent-2: #38bdf8;
+  --on-accent: #070709;
+  --border: rgba(255, 255, 255, 0.22);
+  --topbar-bg: rgba(7, 7, 9, 0.94);
+  --topbar-border: #ef3b47;
+  --drawer-bg: #0e0f12;
+  --table-head-bg: #1e2026;
+  --table-head-ink: #ffffff;
+  --table-bg: rgba(18, 19, 23, 0.94);
+  --table-alt: rgba(255, 255, 255, 0.04);
+  --table-border: rgba(255, 255, 255, 0.18);
+  --quote-bg: rgba(239, 59, 71, 0.1);
+  --code-bg: rgba(56, 189, 248, 0.14);
+  --display-font: "Black Ops One", "Big Shoulders Stencil Display", "Rajdhani", sans-serif;
+  --body-font: "Barlow", system-ui, sans-serif;
+  --radius: 2px;
+}
+
+body[data-theme="infames-condutores"] .cover-frame {
+  border: 3px solid #f5f5f5;
+  box-shadow: -8px 8px 0 rgba(239, 59, 71, 0.85), 8px -8px 0 rgba(56, 189, 248, 0.55);
+  background: rgba(10, 10, 12, 0.82);
+}
+
+body[data-theme="infames-condutores"] .cover-kicker {
+  color: #ef3b47;
+}
+
+body[data-theme="infames-condutores"] .chapter-heading,
+body[data-theme="infames-condutores"] .rules-table th {
+  border-bottom: 2px solid #ef3b47;
+}
+
+body[data-theme="infames-condutores"] .content-quote {
+  border-left-color: #38bdf8;
+}
+
+/* ==================== 6. OS QUATRO ELEMENTOS (Avatar: The Last Airbender) ==================== */
+body[data-theme="quatro-elementos"] {
+  color-scheme: light;
+  --bg: #eadcb8;
+  --bg-pattern:
+    radial-gradient(ellipse at 12% 18%, rgba(255, 255, 255, 0.52), transparent 48%),
+    radial-gradient(ellipse at 88% 82%, rgba(142, 103, 58, 0.16), transparent 46%),
+    repeating-linear-gradient(3deg, rgba(124, 92, 52, 0.03) 0 1px, transparent 1px 5px);
+  --surface: #f7efd7;
+  --surface-2: #efe3c2;
+  --paper: #f6edd3;
+  --ink: #1d1710;
+  --muted: #6b5a3e;
+  --accent: #8b2a14;
+  --accent-2: #1d5e82;
+  --on-accent: #fff6e4;
+  --border: rgba(139, 42, 20, 0.3);
+  --topbar-bg: rgba(242, 229, 196, 0.94);
+  --topbar-border: #8b2a14;
+  --drawer-bg: #efe2c4;
+  --table-head-bg: #8b2a14;
+  --table-head-ink: #fff6e4;
+  --table-bg: rgba(255, 250, 236, 0.88);
+  --table-alt: rgba(180, 128, 60, 0.1);
+  --table-border: rgba(143, 107, 69, 0.3);
+  --quote-bg: rgba(29, 94, 130, 0.09);
+  --code-bg: rgba(139, 42, 20, 0.1);
+  --display-font: "Macondo", "Marcellus", Georgia, serif;
+  --body-font: "Noto Serif", Georgia, serif;
+  --radius: 8px;
+}
+
+body[data-theme="quatro-elementos"] .cover {
+  background: linear-gradient(135deg, #2d140c 0%, #1c2f36 52%, #2b2416 100%);
+  color: #f6edd3;
+}
+
+body[data-theme="quatro-elementos"] .cover-frame {
+  border-color: #d9aa56;
+  background: rgba(34, 21, 13, 0.62);
+}
+
+body[data-theme="quatro-elementos"] .cover-kicker,
+body[data-theme="quatro-elementos"] .cover-title {
+  color: #ffebc1;
+}
+
+body[data-theme="quatro-elementos"] .cover-subtitle {
+  color: #efe2c4;
+}
+
+body[data-theme="quatro-elementos"] .cover-cta.secondary {
+  color: #ffebc1;
+  border-color: #d9aa56;
+}
+
+body[data-theme="quatro-elementos"] .book {
+  border-color: #8f6b45;
+  box-shadow: 0 20px 52px rgba(72, 49, 22, 0.2), inset 0 0 36px rgba(143, 107, 69, 0.14);
+}
+
+/* ==================== 7. PHANTOM SIGNAL (Cyberpunk 2077) ==================== */
+body[data-theme="phantom-signal"] {
+  color-scheme: dark;
+  --bg: #080509;
+  --bg-pattern:
+    radial-gradient(ellipse at 12% 0%, rgba(176, 28, 42, 0.28), transparent 46%),
+    radial-gradient(ellipse at 88% 8%, rgba(15, 72, 88, 0.24), transparent 44%),
+    radial-gradient(ellipse at 50% 55%, rgba(48, 12, 22, 0.24), transparent 68%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.015) 0 1px, transparent 1px 4px),
+    linear-gradient(180deg, #100509 0%, #09060b 52%, #07090e 100%);
+  --surface: #14090e;
+  --surface-2: #1b0c12;
+  --paper: #12080d;
+  --ink: #eaf0f6;
+  --muted: #b29fa8;
+  --accent: #4be7ff;
+  --accent-2: #ff5b52;
+  --on-accent: #080509;
+  --border: rgba(224, 60, 60, 0.42);
+  --topbar-bg: rgba(14, 7, 10, 0.94);
+  --topbar-border: rgba(224, 60, 60, 0.52);
+  --drawer-bg: #13080d;
+  --table-head-bg: #290e17;
+  --table-head-ink: #4be7ff;
+  --table-bg: rgba(20, 9, 14, 0.94);
+  --table-alt: rgba(75, 231, 255, 0.05);
+  --table-border: rgba(224, 60, 60, 0.34);
+  --quote-bg: rgba(255, 46, 147, 0.09);
+  --code-bg: rgba(75, 231, 255, 0.14);
+  --display-font: "Chakra Petch", system-ui, sans-serif;
+  --body-font: "Plus Jakarta Sans", system-ui, sans-serif;
+  --mono-font: "JetBrains Mono", monospace;
+  --radius: 3px;
+}
+
+body[data-theme="phantom-signal"] .book,
+body[data-theme="phantom-signal"] .cover-frame {
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 91, 82, 0.2), inset 0 -1px 0 rgba(75, 231, 255, 0.16);
+}
+
+body[data-theme="phantom-signal"] .cover-title {
+  position: relative;
+  display: inline-block;
+  text-shadow: 0 0 16px rgba(75, 231, 255, 0.32);
+  animation: phantom-title-glitch 4s infinite steps(1, end);
+}
+
+@keyframes phantom-title-glitch {
+  0%, 76%, 84%, 92%, 100% {
+    transform: none;
+    text-shadow: 0 0 16px rgba(75, 231, 255, 0.32);
+  }
+  77% {
+    transform: translate(-1.5px, 0) skewX(-4deg);
+    text-shadow: -2px 0 #ff474d, 2px 0 #4be7ff;
+  }
+  79% {
+    transform: translate(2px, -0.5px) skewX(3deg);
+    text-shadow: 2px 0 #ff474d, -2px 0 #f6b82d;
+  }
+  87% {
+    transform: translate(1.5px, 0);
+    text-shadow: -1.5px 0 #4be7ff, 1.5px 0 #ff474d;
+  }
+}
+
+/* ==================== 8. PORTADORES DE MILAGRES (HQs Marvel / DC) ==================== */
+body[data-theme="portadores-milagres"] {
+  color-scheme: dark;
+  --bg: #163a30;
+  --bg-pattern:
+    radial-gradient(rgba(111, 211, 168, 0.14) 1.2px, transparent 1.2px),
+    radial-gradient(ellipse at 50% 0%, #216348, #122e26 70%);
+  --surface: #1b473a;
+  --surface-2: #225646;
+  --paper: #194236;
+  --ink: #f2f7f4;
+  --muted: #b5decb;
+  --accent: #ffd27a;
+  --accent-2: #6fd3a8;
+  --on-accent: #091d16;
+  --border: #091913;
+  --topbar-bg: rgba(18, 48, 39, 0.95);
+  --topbar-border: #ffd27a;
+  --drawer-bg: #15392f;
+  --table-head-bg: #ffd27a;
+  --table-head-ink: #0a1f18;
+  --table-bg: #1d4a3d;
+  --table-alt: rgba(111, 211, 168, 0.1);
+  --table-border: #0a1b15;
+  --quote-bg: rgba(255, 210, 122, 0.13);
+  --code-bg: rgba(111, 211, 168, 0.16);
+  --display-font: "Bangers", Impact, cursive;
+  --body-font: "Comic Neue", system-ui, sans-serif;
+  --radius: 6px;
+}
+
+body[data-theme="portadores-milagres"] {
+  background-size: 16px 16px, 100% 100%;
+}
+
+body[data-theme="portadores-milagres"] .book,
+body[data-theme="portadores-milagres"] .cover-frame,
+body[data-theme="portadores-milagres"] .content-callout {
+  border: 2.5px solid #081812;
+  box-shadow: 6px 6px 0 #081812;
+}
+
+body[data-theme="portadores-milagres"] .cover-title,
+body[data-theme="portadores-milagres"] .chapter-title,
+body[data-theme="portadores-milagres"] .content-heading {
+  letter-spacing: 0.04em;
+  text-shadow: 2px 2px 0 #081812;
+}
+
+body[data-theme="portadores-milagres"] .rules-table {
+  border: 2px solid #081812;
+  box-shadow: 4px 4px 0 #081812;
+}
+
+/* ==================== EXTRA PRESET: NOVA RÚVIA ==================== */
+body[data-theme="nova-ruvia"] {
+  color-scheme: dark;
+  --bg: #080b0c;
+  --bg-pattern: radial-gradient(ellipse at 20% 0%, rgba(30, 154, 174, 0.16), transparent 48%);
+  --surface: #111618;
+  --surface-2: #182023;
+  --paper: #111719;
+  --ink: #eaf2f3;
+  --muted: #98adb2;
+  --accent: #27b4ca;
+  --accent-2: #66d4e6;
+  --on-accent: #041316;
+  --border: rgba(39, 180, 202, 0.3);
+  --topbar-bg: rgba(10, 14, 16, 0.94);
+  --topbar-border: rgba(39, 180, 202, 0.4);
+  --drawer-bg: #101618;
+  --table-head-bg: #12343b;
+  --table-head-ink: #dcf7fb;
+  --table-bg: #131b1e;
+  --table-alt: rgba(39, 180, 202, 0.07);
+  --table-border: rgba(39, 180, 202, 0.24);
+  --quote-bg: rgba(39, 180, 202, 0.1);
+  --display-font: "Philosopher", Georgia, serif;
+  --body-font: "Raleway", system-ui, sans-serif;
+}
+
+/* ==================== LIBRARY SHELF CARDS ==================== */
+.book-card[data-card-theme="livro-base"] {
+  --card-bg: linear-gradient(155deg, #f8edce, #e5cea0);
+  --card-ink: #26170b;
+  --card-accent: #7b1712;
+  --card-border: rgba(123, 23, 18, 0.45);
+  --card-display-font: "Cinzel", Georgia, serif;
+}
+.book-card[data-card-theme="livro-base"] .book-card-icon {
+  background: rgba(123, 23, 18, 0.12);
+}
+
+.book-card[data-card-theme="ad-astra"] {
+  --card-bg: radial-gradient(ellipse at 85% 15%, rgba(98, 228, 255, 0.16), transparent 46%), linear-gradient(145deg, #1b1138, #070d20);
+  --card-ink: #eef7ff;
+  --card-accent: #62e4ff;
+  --card-border: rgba(242, 201, 109, 0.45);
+  --card-display-font: "Orbitron", sans-serif;
+}
+
+.book-card[data-card-theme="eidos"] {
+  --card-bg: radial-gradient(ellipse at 18% 0%, rgba(103, 83, 152, 0.24), transparent 55%), linear-gradient(145deg, #191d2b, #10131c);
+  --card-ink: #ebe8f5;
+  --card-accent: #bba8ff;
+  --card-border: rgba(182, 162, 246, 0.35);
+  --card-display-font: "Space Grotesk", sans-serif;
+}
+
+.book-card[data-card-theme="fading-humans"] {
+  --card-bg: radial-gradient(ellipse at 80% 0%, rgba(185, 163, 230, 0.14), transparent 46%), linear-gradient(145deg, #2d121c, #16080d);
+  --card-ink: #f8e9f0;
+  --card-accent: #ee8fb6;
+  --card-border: rgba(238, 143, 182, 0.35);
+  --card-display-font: "IM Fell English", Georgia, serif;
+}
+
+.book-card[data-card-theme="infames-condutores"] {
+  --card-bg: linear-gradient(135deg, #1b1d22 0%, #09090b 65%, #190c0f 100%);
+  --card-ink: #f5f5f7;
+  --card-accent: #ff4d57;
+  --card-border: rgba(255, 255, 255, 0.28);
+  --card-display-font: "Black Ops One", "Rajdhani", sans-serif;
+}
+
+.book-card[data-card-theme="quatro-elementos"] {
+  --card-bg: linear-gradient(155deg, #f6edd3, #e6d3a5);
+  --card-ink: #1d1710;
+  --card-accent: #8b2a14;
+  --card-border: rgba(143, 107, 69, 0.5);
+  --card-display-font: "Macondo", serif;
+}
+.book-card[data-card-theme="quatro-elementos"] .book-card-icon {
+  background: rgba(139, 42, 20, 0.12);
+}
+
+.book-card[data-card-theme="phantom-signal"] {
+  --card-bg: radial-gradient(ellipse at 90% 0%, rgba(75, 231, 255, 0.18), transparent 45%), linear-gradient(155deg, #1d0a11, #09060b);
+  --card-ink: #eaf0f6;
+  --card-accent: #4be7ff;
+  --card-border: rgba(224, 60, 60, 0.48);
+  --card-display-font: "Chakra Petch", sans-serif;
+}
+.book-card[data-card-theme="phantom-signal"] .book-card-title {
+  animation: phantom-title-glitch 4s infinite steps(1, end);
+}
+
+.book-card[data-card-theme="portadores-milagres"] {
+  --card-bg: radial-gradient(rgba(111, 211, 168, 0.12) 1px, transparent 1px), linear-gradient(150deg, #1f5343, #133229);
+  --card-ink: #f2f7f4;
+  --card-accent: #ffd27a;
+  --card-border: #071611;
+  --card-display-font: "Bangers", cursive;
+  background-size: 12px 12px, 100% 100%;
+  box-shadow: 5px 5px 0 #071611;
+}
+
+.book-card[data-card-theme="nova-ruvia"] {
+  --card-bg: linear-gradient(145deg, #132125, #0a1012);
+  --card-ink: #eaf2f3;
+  --card-accent: #27b4ca;
+  --card-border: rgba(39, 180, 202, 0.38);
+  --card-display-font: "Philosopher", Georgia, serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-theme="phantom-signal"] .cover-title,
+  .book-card[data-card-theme="phantom-signal"] .book-card-title {
+    animation: none;
+  }
+}

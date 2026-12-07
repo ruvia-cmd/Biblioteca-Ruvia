@@ -1,0 +1,16 @@
+{
+  "slug": "livro-base",
+  "title": "Livro Base",
+  "subtitle": "Livro de Regras Oficial — Fantasia Medieval, Magias, Origens e Especializações",
+  "kicker": "Módulo Básico · Rúvia RPG",
+  "theme": "livro-base",
+  "icon": "⚔",
+  "description": "Regras fundamentais do sistema Rúvia RPG: atributos, perícias, combate, origens, aspectos elementais e criação de itens.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

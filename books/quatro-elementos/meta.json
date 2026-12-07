@@ -1,0 +1,16 @@
+{
+  "slug": "quatro-elementos",
+  "title": "Os Quatro Elementos",
+  "subtitle": "Tradições de Água, Terra, Fogo e Ar — Harmonia, Dobra e Engenhocas",
+  "kicker": "Suplemento · Dobra Elemental",
+  "theme": "quatro-elementos",
+  "icon": "☸",
+  "description": "Artes marciais elementais, técnicas de dobra clássicas e raras, filosofia das nações e engenhocas sem dobra.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

@@ -1,9 +1,17 @@
 {
-  "redirects": [
+  "cleanUrls": false,
+  "headers": [
     {
-      "source": "/(.*)",
-      "destination": "https://exultant-bobcat-35f.notion.site/41fb12745b0980ca88e0eb67cd8a9ccc?v=41fb12745b098027955d000c1a43d51f",
-      "permanent": false
+      "source": "/books/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
     }
   ]
 }

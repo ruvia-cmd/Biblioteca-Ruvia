@@ -1,0 +1,16 @@
+{
+  "slug": "infames-condutores",
+  "title": "Infames Condutores",
+  "subtitle": "Poderes Urbanos, Fumaça, Neon, Concreto e Escolhas sob o Olhar da Cidade",
+  "kicker": "Suplemento · Condutores & Karma",
+  "theme": "infames-condutores",
+  "icon": "⚡",
+  "description": "Regras de Condutores urbanos, poderes elementais modernos, engenhocas técnicas e reputação pública.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

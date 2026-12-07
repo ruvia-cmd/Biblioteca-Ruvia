@@ -1,0 +1,16 @@
+{
+  "slug": "ad-astra",
+  "title": "Ad Astra",
+  "subtitle": "Navegação Estelar, Sintonia Cósmica, Naves e Fronteiras do Espaço Profundo",
+  "kicker": "Suplemento · Ópera Espacial",
+  "theme": "ad-astra",
+  "icon": "✦",
+  "description": "Ambientação de ficção científica em Ópera Espacial inspirada em estrelas, nebulosas e tecnologia cósmica.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

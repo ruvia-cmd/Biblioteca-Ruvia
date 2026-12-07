@@ -1,0 +1,16 @@
+{
+  "slug": "phantom-signal",
+  "title": "Phantom Signal",
+  "subtitle": "Cromo, Cyberdecks, Netrunning, Implantes Cibernéticos e Sobrevivência Corporativa",
+  "kicker": "Suplemento · Interface Neural",
+  "theme": "phantom-signal",
+  "icon": "▓",
+  "description": "Regras cyberpunk de implantes cibernéticos, carga de cromo, hacks de combate/rápidos e vida nas megacidades.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

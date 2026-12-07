@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "slug": "livro-base",
+      "title": "Livro Base",
+      "kicker": "Módulo Básico · Rúvia RPG",
+      "subtitle": "Livro de Regras Oficial — Fantasia Medieval, Magias, Origens e Especializações",
+      "description": "Regras fundamentais do sistema Rúvia RPG: atributos, perícias, combate, origens, aspectos elementais e criação de itens.",
+      "icon": "⚔",
+      "theme": "livro-base"
+    },
+    {
+      "slug": "ad-astra",
+      "title": "Ad Astra",
+      "kicker": "Suplemento · Ópera Espacial",
+      "subtitle": "Navegação Estelar, Sintonia Cósmica, Naves e Fronteiras do Espaço Profundo",
+      "description": "Ambientação de ficção científica em Ópera Espacial inspirada em estrelas, nebulosas e tecnologia cósmica.",
+      "icon": "✦",
+      "theme": "ad-astra"
+    },
+    {
+      "slug": "eidos",
+      "title": "Eidos",
+      "kicker": "Suplemento · Magia Futurista",
+      "subtitle": "CADs, Psiprojetores, Amplificadores, Psionismo e Sequelas em Mundo Tecnarcano",
+      "description": "Fusão entre ciência avançada e magia psíquica com dispositivos CAD, sequelas e engenharia arcana.",
+      "icon": "◈",
+      "theme": "eidos"
+    },
+    {
+      "slug": "fading-humans",
+      "title": "Fading Humans",
+      "kicker": "Suplemento · Sobrevivência & Anomalias",
+      "subtitle": "Sobrevivência Pós-Colapso, Mutações, Esporos e Sobreviventes de um Mundo em Ruínas",
+      "description": "Manual de horror de sobrevivência, anomalias biológicas e criação de gadgets improvisados em terras devastadas.",
+      "icon": "☣",
+      "theme": "fading-humans"
+    },
+    {
+      "slug": "infames-condutores",
+      "title": "Infames Condutores",
+      "kicker": "Suplemento · Condutores & Karma",
+      "subtitle": "Poderes Urbanos, Fumaça, Neon, Concreto e Escolhas sob o Olhar da Cidade",
+      "description": "Regras de Condutores urbanos, poderes elementais modernos, engenhocas técnicas e reputação pública.",
+      "icon": "⚡",
+      "theme": "infames-condutores"
+    },
+    {
+      "slug": "quatro-elementos",
+      "title": "Os Quatro Elementos",
+      "kicker": "Suplemento · Dobra Elemental",
+      "subtitle": "Tradições de Água, Terra, Fogo e Ar — Harmonia, Dobra e Engenhocas",
+      "description": "Artes marciais elementais, técnicas de dobra clássicas e raras, filosofia das nações e engenhocas sem dobra.",
+      "icon": "☸",
+      "theme": "quatro-elementos"
+    },
+    {
+      "slug": "phantom-signal",
+      "title": "Phantom Signal",
+      "kicker": "Suplemento · Interface Neural",
+      "subtitle": "Cromo, Cyberdecks, Netrunning, Implantes Cibernéticos e Sobrevivência Corporativa",
+      "description": "Regras cyberpunk de implantes cibernéticos, carga de cromo, hacks de combate/rápidos e vida nas megacidades.",
+      "icon": "▓",
+      "theme": "phantom-signal"
+    },
+    {
+      "slug": "portadores-milagres",
+      "title": "Portadores de Milagres",
+      "kicker": "Suplemento · HQs & Milagres",
+      "subtitle": "Dons Heroicos, Temas de Milagre, Ímpeto, Vínculo e Combinações Épicas",
+      "description": "Manual de heróis e milagres inspirado nos quadrinhos clássicos: Dons temáticos, Desvantagens e Dons Combinados.",
+      "icon": "★",
+      "theme": "portadores-milagres"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "eidos",
+  "title": "Eidos",
+  "subtitle": "CADs, Psiprojetores, Amplificadores, Psionismo e Sequelas em Mundo Tecnarcano",
+  "kicker": "Suplemento · Magia Futurista",
+  "theme": "eidos",
+  "icon": "◈",
+  "description": "Fusão entre ciência avançada e magia psíquica com dispositivos CAD, sequelas e engenharia arcana.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

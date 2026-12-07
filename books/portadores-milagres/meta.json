@@ -1,0 +1,16 @@
+{
+  "slug": "portadores-milagres",
+  "title": "Portadores de Milagres",
+  "subtitle": "Dons Heroicos, Temas de Milagre, Ímpeto, Vínculo e Combinações Épicas",
+  "kicker": "Suplemento · HQs & Milagres",
+  "theme": "portadores-milagres",
+  "icon": "★",
+  "description": "Manual de heróis e milagres inspirado nos quadrinhos clássicos: Dons temáticos, Desvantagens e Dons Combinados.",
+  "chapters": [
+    {
+      "id": "cap-01",
+      "title": "Capítulo 1 · Visão Geral",
+      "file": "cap-01-visao-geral.md"
+    }
+  ]
+}

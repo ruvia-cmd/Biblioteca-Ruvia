@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Rúvia</title>
+  <meta name="description" content="Biblioteca oficial de livros, regras e suplementos do universo Rúvia RPG.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23160d07'/><path d='M25 22h20c7 0 10 4 10 10v46c-4-4-9-6-15-6H25V22zm50 0H55c-7 0-10 4-10 10v46c4-4 9-6 15-6h15V22z' fill='none' stroke='%23e0b861' stroke-width='6' stroke-linejoin='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Bangers&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Big+Shoulders+Stencil+Display:wght@600;800&family=Black+Ops+One&family=Chakra+Petch:wght@500;600;700&family=Cinzel:wght@500;600;700;800&family=Comic+Neue:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Exo+2:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IM+Fell+English:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Macondo&family=Marcellus&family=Mulish:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Orbitron:wght@500;700;800&family=Patrick+Hand&family=Philosopher:wght@400;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Rajdhani:wght@500;600;700&family=Raleway:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Spectral:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/themes.css">
+</head>
+<body data-theme="hub">
+  <header class="topbar" id="topbar">
+    <div class="topbar-brand-group">
+      <a class="brand" id="brandHomeLink" href="?" aria-label="Voltar para a Biblioteca Rúvia">
+        <span class="brand-mark" aria-hidden="true">❖</span>
+        <span>Biblioteca Rúvia</span>
+      </a>
+      <div class="page-crumb" id="pageCrumb" hidden>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <select id="pageSwitcher" class="page-switcher" aria-label="Alternar página"></select>
+      </div>
+    </div>
+
+    <div class="search" id="searchContainer">
+      <label class="visually-hidden" for="searchInput">Pesquisar</label>
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Buscar nesta página..." autocomplete="off">
+        <button id="searchClearBtn" class="search-clear" type="button" aria-label="Limpar busca" hidden>×</button>
+      </div>
+      <div id="searchResults" class="search-results" aria-live="polite"></div>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="tocButton" class="plain-button" type="button" aria-expanded="false" aria-controls="tocDrawer" hidden>
+        <span aria-hidden="true">☰</span> Sumário
+      </button>
+      <button id="authorAuthBtn" class="author-chip" type="button" title="Acesso do autor">
+        <span id="authorAuthIcon" aria-hidden="true">🔒</span>
+        <span id="authorAuthLabel">Autor</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="tocOverlay" class="toc-overlay" hidden></div>
+  <aside id="tocDrawer" class="toc-drawer" aria-label="Sumário" aria-hidden="true">
+    <div class="toc-head">
+      <div>
+        <p class="toc-kicker" id="tocBookKicker">Índice da Página</p>
+        <h2>Sumário</h2>
+      </div>
+      <button id="tocClose" class="icon-button" type="button" aria-label="Fechar sumário">×</button>
+    </div>
+    <div class="toc-filter-wrap">
+      <input id="tocFilterInput" class="toc-filter" type="search" placeholder="Filtrar títulos do sumário..." autocomplete="off">
+    </div>
+    <nav id="tocContent" class="toc-content"></nav>
+  </aside>
+
+  <main id="appMain">
+    <!-- ==================== HOME / BIBLIOTECA ==================== -->
+    <section id="libraryView" class="library-view">
+      <div class="library-hero">
+        <p class="library-kicker">Acervo Oficial · Sistema &amp; Suplementos</p>
+        <h1 class="library-title">Biblioteca Rúvia</h1>
+        <p class="library-subtitle">
+          Tomos completos de regras, mundos e suplementos de Rúvia RPG — cada livro com sua própria estética, sumário interativo e busca instantânea por todo o conteúdo.
+        </p>
+      </div>
+
+      <div id="authorHubBar" class="author-bar" hidden>
+        <div class="author-bar-left">
+          <span class="author-badge">✦ Modo Autor ativo</span>
+          <span id="authorPendingSummary" class="author-pending"></span>
+        </div>
+        <div class="author-bar-actions">
+          <button id="newPageBtn" class="btn-primary" type="button">+ Nova Página</button>
+          <button id="hubImportBtn" class="btn-secondary" type="button">Importar .md / .txt</button>
+          <button id="guideBtn" class="btn-secondary" type="button">Guia de Escrita</button>
+          <button id="publishAllBtn" class="btn-accent" type="button" disabled>Publicar no Site</button>
+        </div>
+      </div>
+
+      <div id="libraryGrid" class="library-grid" aria-live="polite"></div>
+
+      <footer class="library-footer">
+        <span>Biblioteca Rúvia · Leitura otimizada para documentos extensos (1.000+ páginas)</span>
+        <button id="footerAuthorBtn" class="link-button" type="button">Gerenciar como Autor</button>
+      </footer>
+    </section>
+
+    <!-- ==================== PÁGINA DO LIVRO ==================== -->
+    <section id="bookView" class="book-view" hidden>
+      <div id="authorBookBar" class="author-book-bar" hidden>
+        <div class="author-book-bar-group">
+          <button id="modeReadBtn" class="seg-btn active" type="button">📖 Leitura</button>
+          <button id="modeEditBtn" class="seg-btn" type="button">✎ Editar (Notion)</button>
+        </div>
+        <div class="author-book-bar-group">
+          <button id="bookSettingsBtn" class="btn-secondary" type="button">⚙ Página &amp; Estética</button>
+          <button id="bookImportBtn" class="btn-secondary" type="button">⤓ Importar Texto</button>
+          <button id="bookExportBtn" class="btn-secondary" type="button">⤒ Exportar .md</button>
+          <button id="bookGuideBtn" class="btn-secondary" type="button">? Marcações</button>
+          <button id="bookPublishBtn" class="btn-accent" type="button">Publicar Alterações</button>
+        </div>
+      </div>
+
+      <!-- CAPA DO LIVRO -->
+      <section id="bookCover" class="cover">
+        <div class="cover-bg" aria-hidden="true"></div>
+        <div class="cover-frame">
+          <p id="coverKicker" class="cover-kicker"></p>
+          <h1 id="coverTitle" class="cover-title"></h1>
+          <p id="coverSubtitle" class="cover-subtitle"></p>
+          <div class="cover-actions">
+            <a id="startReadingBtn" class="cover-cta" href="#book">Começar Leitura ↓</a>
+            <button id="coverTocBtn" class="cover-cta secondary" type="button">Abrir Sumário</button>
+          </div>
+          <div id="coverMeta" class="cover-meta"></div>
+        </div>
+      </section>
+
+      <!-- MODO LEITURA -->
+      <div id="readerWorkspace" class="reader-workspace">
+        <article id="book" class="book" aria-label="Conteúdo integral do livro"></article>
+        <div id="readerStatus" class="reader-status" hidden></div>
+      </div>
+
+      <!-- MODO EDITOR NOTION (APENAS AUTOR) -->
+      <section id="editorView" class="editor-workspace" hidden>
+        <aside class="editor-sidebar" aria-label="Capítulos da página">
+          <div class="editor-sidebar-head">
+            <div>
+              <strong>Capítulos &amp; Seções</strong>
+              <div id="editorBookStats" class="editor-stats"></div>
+            </div>
+            <button id="addChapterBtn" class="btn-primary btn-sm" type="button" title="Adicionar capítulo">+</button>
+          </div>
+          <ul id="editorChapterList" class="editor-chapter-list"></ul>
+        </aside>
+
+        <div class="editor-main">
+          <div class="editor-chapter-header">
+            <input id="chapterTitleInput" class="chapter-title-input" type="text" placeholder="Título do capítulo (Ex: Capítulo 1 · Introdução)">
+            <div class="editor-view-switch">
+              <button id="splitPaneBtn" class="seg-btn active" type="button">Dividido</button>
+              <button id="rawOnlyBtn" class="seg-btn" type="button">Texto</button>
+              <button id="previewOnlyBtn" class="seg-btn" type="button">Prévia</button>
+            </div>
+          </div>
+
+          <div class="editor-toolbar" id="editorToolbar" role="toolbar" aria-label="Formatação rápida">
+            <button type="button" data-md="h1" title="Título 1 (#)">H1</button>
+            <button type="button" data-md="h2" title="Título 2 (##)">H2</button>
+            <button type="button" data-md="h3" title="Título 3 (###)">H3</button>
+            <button type="button" data-md="h4" title="Título 4 (####)">H4</button>
+            <span class="tb-sep"></span>
+            <button type="button" data-md="bold" title="Negrito (**texto**)"><b>B</b></button>
+            <button type="button" data-md="italic" title="Itálico (*texto*)"><i>I</i></button>
+            <button type="button" data-md="code" title="Código (`texto`)"><code>&lt;/&gt;</code></button>
+            <span class="tb-sep"></span>
+            <button type="button" data-md="list" title="Lista (- item)">• Lista</button>
+            <button type="button" data-md="olist" title="Lista numerada (1. item)">1. Lista</button>
+            <button type="button" data-md="quote" title="Citação (> texto)">❝ Citação</button>
+            <button type="button" data-md="callout" title="Caixa de destaque (> [!NOTE])">⚑ Destaque</button>
+            <button type="button" data-md="table" title="Inserir tabela ajustável">⊞ Tabela</button>
+            <button type="button" data-md="hr" title="Linha divisória (---)">― Divisor</button>
+            <span class="tb-spacer"></span>
+            <span id="chapterCharCount" class="editor-stats"></span>
+          </div>
+
+          <div class="editor-panes layout-split" id="editorPanes">
+            <div class="editor-input-wrap">
+              <textarea id="chapterTextarea" class="chapter-textarea" spellcheck="true" placeholder="Escreva usando #, ##, ### para títulos, *itálico*, **negrito**, | col1 | col2 | para tabelas, > para citações, ou digite / no início da linha para abrir o menu estilo Notion..."></textarea>
+              <div id="slashMenu" class="slash-menu" hidden></div>
+            </div>
+            <div class="editor-preview-wrap">
+              <div class="preview-badge">Prévia ao vivo com a estética da página</div>
+              <div id="editorPreview" class="book editor-preview"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Voltar ao topo">↑</button>
+
+  <!-- ==================== MODAIS ==================== -->
+  <div id="modalOverlay" class="modal-overlay" hidden>
+    <div id="modalDialog" class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle">Modal</h2>
+        <button id="modalCloseBtn" class="icon-button" type="button" aria-label="Fechar modal">×</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toastBox" class="toast-box" aria-live="polite"></div>
+
+  <script src="js/markdown.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
