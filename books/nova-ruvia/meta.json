@@ -9,8 +9,43 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-famu",
+      "title": "O Mundo Moderno",
+      "file": "cap-02-cap-02-famu.md"
+    },
+    {
+      "id": "cap-03-gal7",
+      "title": "A Arte na Era Moderna",
+      "file": "cap-03-cap-03-gal7.md"
+    },
+    {
+      "id": "cap-04-gsb4",
+      "title": "Perícias",
+      "file": "cap-04-cap-04-gsb4.md"
+    },
+    {
+      "id": "cap-05-hqej",
+      "title": "Talentos",
+      "file": "cap-05-cap-05-hqej.md"
+    },
+    {
+      "id": "cap-06-j5v3",
+      "title": "Ações de Interlúdio",
+      "file": "cap-06-cap-06-j5v3.md"
+    },
+    {
+      "id": "cap-07-jn99",
+      "title": "Veículos",
+      "file": "cap-07-cap-07-jn99.md"
+    },
+    {
+      "id": "cap-08-k0g9",
+      "title": "Itens",
+      "file": "cap-08-cap-08-k0g9.md"
     }
   ]
 }

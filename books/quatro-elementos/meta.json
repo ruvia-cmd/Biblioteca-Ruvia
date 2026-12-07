@@ -9,8 +9,68 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-nk3q",
+      "title": "O Cenário",
+      "file": "cap-02-cap-02-nk3q.md"
+    },
+    {
+      "id": "cap-03-nx9d",
+      "title": "A Dobra",
+      "file": "cap-03-cap-03-nx9d.md"
+    },
+    {
+      "id": "cap-04-o8gb",
+      "title": "Os Elementos",
+      "file": "cap-04-cap-04-o8gb.md"
+    },
+    {
+      "id": "cap-05-or6b",
+      "title": "Progressão",
+      "file": "cap-05-cap-05-or6b.md"
+    },
+    {
+      "id": "cap-06-p4tk",
+      "title": "Criação de Personagem",
+      "file": "cap-06-cap-06-p4tk.md"
+    },
+    {
+      "id": "cap-07-pl4v",
+      "title": "Origens",
+      "file": "cap-07-cap-07-pl4v.md"
+    },
+    {
+      "id": "cap-08-pykv",
+      "title": "Os Não-Dominadores",
+      "file": "cap-08-cap-08-pykv.md"
+    },
+    {
+      "id": "cap-09-qgch",
+      "title": "Estilos de Dobra",
+      "file": "cap-09-cap-09-qgch.md"
+    },
+    {
+      "id": "cap-10-robo",
+      "title": "Habilidades e Talentos",
+      "file": "cap-10-cap-10-robo.md"
+    },
+    {
+      "id": "cap-11-ru95",
+      "title": "O Mundo Espiritual",
+      "file": "cap-11-cap-11-ru95.md"
+    },
+    {
+      "id": "cap-12-s5dr",
+      "title": "Itens",
+      "file": "cap-12-cap-12-s5dr.md"
+    },
+    {
+      "id": "cap-13-sgrj",
+      "title": "O Narrador",
+      "file": "cap-13-cap-13-sgrj.md"
     }
   ]
 }
