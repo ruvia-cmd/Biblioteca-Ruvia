@@ -98,7 +98,14 @@
   }
 
   async function ghRequest(path, token, opts) {
-    const res = await fetch(`https://api.github.com${path}`, {
+    const method = (opts && opts.method ? opts.method : "GET").toUpperCase();
+    let fullUrl = `https://api.github.com${path}`;
+    if (method === "GET") {
+      const sep = fullUrl.includes("?") ? "&" : "?";
+      fullUrl += `${sep}_t=${Date.now()}`;
+    }
+    const res = await fetch(fullUrl, {
+      cache: "no-store",
       ...(opts || {}),
       headers: {
         Accept: "application/vnd.github+json",
@@ -271,16 +278,19 @@
         .map((t) => t.path)
     );
 
-    const manifest = await loadManifest();
+    const hasManifestDraft = keys.includes("manifest");
+    const manifest = hasManifestDraft ? await loadManifest() : await loadRemoteManifest();
     const validSlugs = new Set((manifest.books || []).map((b) => b.slug));
 
     const pendingWrites = [];
 
-    // 1. Updated manifest
-    pendingWrites.push({
-      path: "books/manifest.json",
-      content: JSON.stringify(manifest, null, 2) + "\n",
-    });
+    // 1. Updated manifest only when author actually modified library pages/order
+    if (hasManifestDraft) {
+      pendingWrites.push({
+        path: "books/manifest.json",
+        content: JSON.stringify(manifest, null, 2) + "\n",
+      });
+    }
 
     // 2. Collect files for every drafted book
     const draftedSlugs = keys
@@ -338,20 +348,22 @@
       });
     }
 
-    // 3. Remove deleted books from tree
-    existingBookFiles.forEach((oldPath) => {
-      const m = oldPath.match(/^books\/([^/]+)\//);
-      if (m && !validSlugs.has(m[1])) {
-        pendingWrites.push({ path: oldPath, sha: null });
-      }
-    });
+    // 3. Remove deleted books from tree only when manifest was explicitly changed
+    if (hasManifestDraft) {
+      existingBookFiles.forEach((oldPath) => {
+        const m = oldPath.match(/^books\/([^/]+)\//);
+        if (m && !validSlugs.has(m[1])) {
+          pendingWrites.push({ path: oldPath, sha: null });
+        }
+      });
+    }
 
     // 4. Upload blobs in batches of 4
     const uploads = pendingWrites.filter((w) => w.content !== undefined);
     const deletions = pendingWrites.filter((w) => w.sha === null);
 
     report(`Enviando ${uploads.length} arquivo(s) para o GitHub...`);
-    const treeEntries = [];
+    const uploadEntries = [];
 
     await mapConcurrent(uploads, 4, async (item, i) => {
       report(`Enviando arquivo ${i + 1} de ${uploads.length}: ${item.path}`);
@@ -364,7 +376,7 @@
           body: JSON.stringify({ content: item.content, encoding: "utf-8" }),
         }
       );
-      treeEntries.push({
+      uploadEntries.push({
         path: item.path,
         mode: "100644",
         type: "blob",
@@ -372,57 +384,93 @@
       });
     });
 
-    deletions.forEach((d) => {
-      treeEntries.push({
-        path: d.path,
-        mode: "100644",
-        type: "blob",
-        sha: null,
-      });
-    });
-
     report("Criando commit na branch main...");
-    const newTree = await ghRequest(
-      `/repos/${REPO_OWNER}/${REPO_NAME}/git/trees`,
-      token,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          base_tree: baseTreeSha,
-          tree: treeEntries,
-        }),
-      }
-    );
+    let latestHeadSha = baseCommitSha;
+    let latestTreeSha = baseTreeSha;
+    let activeDeletions = deletions;
+    let finalCommit = null;
 
-    const newCommit = await ghRequest(
-      `/repos/${REPO_OWNER}/${REPO_NAME}/git/commits`,
-      token,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          message: `Atualiza Biblioteca Rúvia (${uploads.length} arquivo(s))`,
-          tree: newTree.sha,
-          parents: [baseCommitSha],
-        }),
+    for (let attempt = 0; attempt < 2; attempt++) {
+      if (attempt > 0) {
+        report("Sincronizando com atualização recente no GitHub...");
+        const freshRef = await ghRequest(
+          `/repos/${REPO_OWNER}/${REPO_NAME}/git/ref/heads/${REPO_BRANCH}`,
+          token
+        );
+        latestHeadSha = freshRef.object.sha;
+        const freshCommit = await ghRequest(
+          `/repos/${REPO_OWNER}/${REPO_NAME}/git/commits/${latestHeadSha}`,
+          token
+        );
+        latestTreeSha = freshCommit.tree.sha;
+        const freshTree = await ghRequest(
+          `/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/${latestTreeSha}?recursive=1`,
+          token
+        );
+        const freshPaths = new Set((freshTree.tree || []).map((t) => t.path));
+        activeDeletions = deletions.filter((d) => freshPaths.has(d.path));
       }
-    );
 
-    await ghRequest(
-      `/repos/${REPO_OWNER}/${REPO_NAME}/git/refs/heads/${REPO_BRANCH}`,
-      token,
-      {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ sha: newCommit.sha, force: false }),
+      const treeEntries = uploadEntries.concat(
+        activeDeletions.map((d) => ({
+          path: d.path,
+          mode: "100644",
+          type: "blob",
+          sha: null,
+        }))
+      );
+
+      const newTree = await ghRequest(
+        `/repos/${REPO_OWNER}/${REPO_NAME}/git/trees`,
+        token,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            base_tree: latestTreeSha,
+            tree: treeEntries,
+          }),
+        }
+      );
+
+      const newCommit = await ghRequest(
+        `/repos/${REPO_OWNER}/${REPO_NAME}/git/commits`,
+        token,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: `Atualiza Biblioteca Rúvia (${uploads.length} arquivo(s))`,
+            tree: newTree.sha,
+            parents: [latestHeadSha],
+          }),
+        }
+      );
+
+      try {
+        await ghRequest(
+          `/repos/${REPO_OWNER}/${REPO_NAME}/git/refs/heads/${REPO_BRANCH}`,
+          token,
+          {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ sha: newCommit.sha, force: false }),
+          }
+        );
+        finalCommit = newCommit;
+        break;
+      } catch (err) {
+        if (attempt === 0 && /fast forward/i.test(err.message || "")) {
+          continue;
+        }
+        throw err;
       }
-    );
+    }
 
     await idbClearAll();
     return {
-      commitSha: newCommit.sha,
-      htmlUrl: `https://github.com/${REPO_OWNER}/${REPO_NAME}/commit/${newCommit.sha}`,
+      commitSha: finalCommit.sha,
+      htmlUrl: `https://github.com/${REPO_OWNER}/${REPO_NAME}/commit/${finalCommit.sha}`,
       filesUpdated: uploads.length,
       filesDeleted: deletions.length,
     };
