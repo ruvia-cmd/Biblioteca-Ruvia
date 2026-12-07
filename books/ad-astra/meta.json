@@ -9,8 +9,73 @@
   "chapters": [
     {
       "id": "cap-01",
-      "title": "Capítulo 1 · Visão Geral",
-      "file": "cap-01-visao-geral.md"
+      "title": "Introdução",
+      "file": "cap-01-cap-01.md"
+    },
+    {
+      "id": "cap-02-tn59",
+      "title": "O Universo",
+      "file": "cap-02-cap-02-tn59.md"
+    },
+    {
+      "id": "cap-03-vko3",
+      "title": "Criação de Personagem",
+      "file": "cap-03-cap-03-vko3.md"
+    },
+    {
+      "id": "cap-04-wjzz",
+      "title": "Espécies",
+      "file": "cap-04-cap-04-wjzz.md"
+    },
+    {
+      "id": "cap-05-xi8p",
+      "title": "Novas Perícias",
+      "file": "cap-05-cap-05-xi8p.md"
+    },
+    {
+      "id": "cap-06-y2yb",
+      "title": "Especializações",
+      "file": "cap-06-cap-06-y2yb.md"
+    },
+    {
+      "id": "cap-07-ziwr",
+      "title": "Ofícios",
+      "file": "cap-07-cap-07-ziwr.md"
+    },
+    {
+      "id": "cap-08-09p5",
+      "title": "Matrizes",
+      "file": "cap-08-cap-08-09p5.md"
+    },
+    {
+      "id": "cap-09-10a7",
+      "title": "Mecânicas da Nave",
+      "file": "cap-09-cap-09-10a7.md"
+    },
+    {
+      "id": "cap-10-1vwg",
+      "title": "Exploração Interestelar",
+      "file": "cap-10-cap-10-1vwg.md"
+    },
+    {
+      "id": "cap-11-300r",
+      "title": "Interlúdios",
+      "file": "cap-11-cap-11-300r.md"
+    },
+    {
+      "id": "cap-12-4mmg",
+      "title": "Itens",
+      "file": "cap-12-cap-12-4mmg.md"
+    },
+    {
+      "id": "cap-13-5hh5",
+      "title": "Criaturas e Ameaças",
+      "file": "cap-13-cap-13-5hh5.md"
+    },
+    {
+      "id": "cap-14-6sy1",
+      "title": "Guia do Narrador",
+      "file": "cap-14-cap-14-6sy1.md"
     }
   ]
 }
