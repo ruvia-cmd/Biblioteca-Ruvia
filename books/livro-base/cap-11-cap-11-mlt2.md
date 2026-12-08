@@ -131,11 +131,11 @@ A penalidade se aplica ao teste realizado pela ação (ataque, perícia, efeito,
 
 Para além disso, sempre que uma habilidade que custe um tipo específico de ação e PM for utilizada como reação, seu custo é aumentado, seguindo as orientações da tabela abaixo;
 
-| Ação usada como Reação | Penalidade ao teste                                       |
+| Ação usada como Reação | Aumento no Custo                                       |
 | ---------------------- | --------------------------------------------------------- |
-| Ação Secundária        | Custo Base + Metade do Custo Base (Aproximando para cima) |
-| Ação Primária          | Dobro do Custo Base                                       |
-| Ação Completa          | Triplo do Custo Base                                      |
+| Ação Secundária        | Custo Base + 1 |
+| Ação Primária          | Custo Base + 2                                       |
+| Ação Completa          | Custo Base + 4                                      |
 ### Restrições
 - O personagem **precisa ter sua Reação disponível** para usar esta mecânica. Sem Reação, não há Reação Aberta.
 - Apenas **uma Reação** pode ser realizada por rodada, independentemente do tipo.
