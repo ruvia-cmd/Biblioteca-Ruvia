@@ -340,17 +340,17 @@ Encantamentos passivos não têm alcance. Encantamentos ativos têm alcance **To
 
 Por padrão, encantamentos afetam **1 célula** (um único alvo).
 
-- Cada PE gasto em área adiciona **+3 células** à área.
+- Cada PE gasto em área adiciona **+2 células** à área.
 - Se o encantamento tiver **Transformação**, ele recebe **+3 células** de área por ponto do valor cristalizado desse domínio, sem gastar PE.
 - As células da área devem ser contíguas e formam um desenho livre, **definido na criação** da obra (uma linha, um quadrado, um cone, um anel ao redor do portador…). Na ativação, o portador apenas posiciona esse desenho dentro do alcance.
 
 | PE em área | Tamanho da área (sem Transformação) |
 | --- | --- |
 | 0 | 1 célula |
-| 1 | 4 células |
-| 2 | 7 células |
-| 3 | 10 células |
-| 4 | 13 células |
+| 1 | 3 células |
+| 2 | 5 células |
+| 3 | 7 células |
+| 4 | 9 células |
 
 #### Passo 6 — Efeito contínuo
 
@@ -367,7 +367,7 @@ Por **2 PE**, um efeito do encantamento se torna contínuo: ele persiste sem pre
 | Distinguir aliados | Efeitos ignoram aliados | +1 PE por efeito |
 | Escalonamento | +1 dado ou +2 faces | 1 PE cada |
 | Alcance | +3 células | 1 PE cada |
-| Área | +3 células | 1 PE cada |
+| Área | +2 células | 1 PE cada |
 | Efeito contínuo | Mantém o efeito até o fim da cena | 2 PE por efeito |
 | Tipo de ação | Secundária / reação / livre | 1 / 2 / 4 PE |
 | Disparo automático | Gatilho definido na criação | 2 PE |
