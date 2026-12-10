@@ -1,5 +1,3 @@
-# Capítulo 7
-
 A aventura não é feita apenas de batalhas.
 
 Essa é uma verdade que os bardos costumam omitir nas versões mais populares de suas canções — porque ninguém paga para ouvir sobre a noite em que o grupo acendeu uma fogueira às margens de um rio e ficou em silêncio por um longo tempo, cada um pensando em coisas diferentes, sem que nada de especial acontecesse. E no entanto, é exatamente nesses momentos que as histórias mais importantes se passam. É aí que o guerreiro examina seus machucados e decide se eles valem a causa. É aí que o artista processa o que viu e transforma em expressão o que não consegue digerir de outra forma. É aí que o grupo deixa de ser um conjunto de indivíduos com objetivos vagamente alinhados e começa, talvez, a se tornar outra coisa.
@@ -22,17 +20,126 @@ Use esse tempo bem.
 
 Ou use-o como quiser. Em Rúvia, às vezes, a diferença entre as duas coisas é menor do que parece.
 
-*Durante um interlúdio, um personagem recebe 3 ações de interlúdio. Esse valor aumenta para 4 ao atingir o nível 5, para 5 ao atingir o nível 9, para 6 ao atingir o nível 14 e para 7 ao atingir o nível 20*. Durante o interlúdio o personagem pode utilizar suas ações de interlúdio para efetuar qualquer uma das ações listadas abaixo;
+## Regras do interlúdio
 
-- **Descansar** - Ao realizar a ação de descansar, o personagem opta por tirar um tempo para si, equilibrar sua mente e seu corpo e se recuperar dos efeitos de um dia cansativo. Ao efetuar a ação "Descansar" o jogador deverá gastar uma ação de interlúdio e dois recursos, para então escolher entre; recuperar 50% de seu PV Max e 50% de seu PE Max, ou recuperar 100% de seu PV Max e 0% de seu PE Max, ou recuperar 100% de seu PE Max e 0% de seu PV Max. Ao realizar essa ação, o jogador também pode, alternativamente, optar por consumir um único recurso, para regenerar apenas metade de sua vitalidade ou energia ou gastar 4 recursos para recuperar todos os dois inteiramente. Custo: 2 Recursos (base)
-- **Treinar Vitalidade** - Gastando uma ação de interlúdio, o personagem pode dedicar seu tempo livre a enrijecer seu corpo e a se acostumar com a sensação do seu sangue escorrendo para fora de sua pele, tornando-se efetivamente mais capaz de lidar com as provações físicas que o caminho lhe lançará. Ao realizar a ação de interlúdio "Treinar Vitalidade", o personagem receberá um valor de pontos de vitalidade máximos igual a um terço do seu nível atual (aproximando para cima). Custo: 2 Recursos
-- **Treinar Energia** - Focando em técnicas de respiração e em exercícios cardiovasculares, o usuário é capaz de tornar seu corpo e sua alma mais duráveis perante ao mundo, o que se reflete como a capacidade de conjurar mais magias e agir com mais frequência durante momentos de estresse e necessidade. Realizando a ação de interlúdio "Treinar Energia", o personagem receberá um valor de pontos de Energia máximos igual a um terço do seu nível atual (aproximando para cima). Custo: 2 Recursos
-- **Treinar Perícia** - Estudar um novo assunto ou mesmo se aprimorar em algo que você já é capaz de fazer é sempre uma atividade recompensadora em momentos de calmaria, e útil em momentos de estresse. Seja para dominar uma nova habilidade ou para se tornar ainda melhor em algo que ele já faz bem, sempre que um personagem gasta uma ação de interlúdio para treinar perícias, ele receberá 1 ponto de perícia extra para colocar em qualquer perícia que tenha desbloqueada. Custo: 2 Recursos
-- **Ação de Origem** - Todo personagem carrega consigo muito do que viveu e aprendeu no tempo em que passou em sua terra natal, e isso inclui ritos, costumes e práticas de seu povo que são utilizados por ele até os dias de hoje para adquirir determinadas vantagens quando necessário. Gastando uma ação de interlúdio, um personagem pode realizar sua ação de origem, descrita na página de origens. Custo: Variável a depender da ação de origem
-- **Criar Arte** - Alguns artistas precisam de um método de criação de arte mais rigoroso e específico quando se dedicam a criação de uma obra de arte. Diferentemente de um lutador ou um orador, que podem simplesmente demonstrar sua arte no momento em que precisarem de um efeito mágico desejado, artistas como escultores ou joalheiros precisam de tempo para compor suas peças de arte, que devido ao esmero adicional envolvido no processo, se tornam mais poderosas que as artes instantâneas. Gatando uma ação de interlúdio, um jogador pode gastar 2 recursos para criar uma peça de arte e imbuí-la com uma magia, seguindo as regras de criação de magias para itens mágicos na página de magias. Alternativamente, o jogador pode fazer essa ação gastando apenas 1 recurso para consertar uma obra de arte criada por ele ou por alguém que possua a mesma especialização que ele; se o fizer, a obra receberá de volta todas as cargas perdidas. Custo: 2 Recursos
-- **Refinar Equipamentos** - É sempre bom verificar os equipamentos que você tem enquanto está em um momento de tranquilidade, especialmente considerando que você não tem certeza do que o destino lhe aguarda. Com uma ação de interlúdio, e gastando um recurso, um jogador pode escolher um equipamento seu ou de um aliado que tenha autorizado para refinar; um equipamento refinado confere +1 em RD (se ofertar RD), +1 na defesa (se ofertar defesa), +1 no teste de ataque (se ofertar um teste de ataque), +1 no dano/efeito do ataque (se ofertar dano ou efeito para ataque) OU +1 no efeito geral (se ofertar um efeito geral). Um mesmo equipamento pode ser refinado múltiplas vezes durante um interlúdio. Alternativamente, também gastando um recurso, um jogador pode optar por criar um pacote de munição simples, ou gastar 3 recursos para criar um pacote de munições especial, listado na área de munições na página de equipamentos. Custo: 1 Recurso
-- **Coletar recursos** - Explorar as redondezas de sua localidade em busca de recursos úteis e valiosos é sempre bom para um grupo que precisará de recursos constantemente para realizar a maior parte de suas ações de interlúdio com total eficiência. Ao optar por gastar uma ação de interlúdio para coletar recursos, o jogador deverá fazer um teste de perícia de exploração. O resultado do teste dividido por 10 (aproximando para baixo) será o numero de recursos encontrados pelo jogador. Caso o resultado do teste tenha sido um crítico natural, o jogador receberá 1 recurso extra. Sem Custo Em Recursos
-- **Domesticar criatura** - Ao longo das andanças que um grupo de aventureiros tipicamente faz em prol de concluir suas aventuras, é comum que esse grupo se depare com animais, monstros, feras e criaturas dos mais diversos tipos vagando por ai com as mais diversas intenções. Caso o grupo consiga capturar uma criatura viva, durante um interlúdio, um jogador pode realizar uma ação de interlúdio para tentar domesticar a criatura. Em base, o teste de domesticação funciona da seguinte maneira; o jogador irá efetuar um teste de adestramento enquanto a criatura realizará um teste de vontade; caso o jogador tenha um resultado em 5 pontos ou mais maior que o da criatura, ele conseguirá domestica-la, se não, ele terá falhado. Existem diversos modificadores que podem ser aplicados no processo; a depender de como o grupo tratou aquela criatura, a criatura pode receber um bônus ou uma redução de até 10 pontos em seu teste; além disso, o jogador pode optar por gastar 3 recursos antes de efetuar o teste para ter vantagem na rolagem. Uma criatura domesticada se tornará um aliado de um tipo definido pelo narrador de nível iniciante. Custo: 2 Recursos
-- **Planejar** - Embora o futuro pertença somente aos deuses, ter uma rota bem estruturada e estabelecida de planejamento para o que será feito a seguir é sempre algo muito bem vindo para todos os mortais. Com uma ação de interlúdio, um ou mais companheiros de equipe (cada um dos envolvidos terá de gastar sua própria ação de interlúdio para receber os bônus dessa ação) podem se reunir e traçar um plano claro, conversando entre sí, definindo suas metas, metodologias e estruturas - efetivamente conversando sobre o que pretendem fazer a seguir e como pretendem o fazer. Até o próximo interlúdio, todos os envolvidos na ação de planejar receberão um bônus de +1 para cada jogador que gastou sua ação de interlúdio planejando em todos os testes que sejam diretamente direcionados a seguir o plano proposto. Vale ressaltar que deixar o plano em aberto ou usar palavras vagas enquanto descreve o plano (com o intuito de torna-lo mais versátil e utilizável em vários contextos e situações diferentes) pode não ser uma ideia muito boa, visto que caso haja brecha de interpretação no que foi planejado, a interpretação que será considerada será a do narrador, que escolherá se o bônus pode ou não ser utilizado naquela ação a qual não ficou claro se era ou não parte do plano. Custo: 1 Recurso
-- **Treinar Domínio** - Aumentar sua capacidade mágica é aumentar sua capacidade de produzir arte. Gastando uma ação de interlúdio e dois recursos, um jogador pode optar por treinar um de seus quatro domínios (Invocação, Manipulação, Emanação ou Transformação) recebendo +1 ponto no domínio escolhido. Custo: 3 Recursos.
-- **Treinar Elemento** - A Arte é tão impactante em uma magia quanto a natureza ao seu redor. Entrar em comunhão com o mundo natural torna sua capacidade de produzir efeitos mágicos de um elemento em específico ainda mais poderosa, lhe permitindo atingir patamares ainda mais elevados em seu domínio arcano. Com uma ação de interlúdio, um jogador pode optar por treinar sua conexão com qualquer um dos 12 elementos (excluíndo, claro, espírito), recebendo assim +2 pontos no elemento escolhido. Custo: 2 Recursos
+**Ações de interlúdio.** Durante um interlúdio, cada personagem recebe **3 ações de interlúdio** até o nível 10 e **4 ações** a partir do nível 11 (nível total). Cada ação listada neste capítulo gasta uma ação de interlúdio, salvo indicação contrária, e a mesma ação pode ser escolhida mais de uma vez no mesmo interlúdio. Algumas habilidades de especialização concedem ações extras de uso restrito (por exemplo, só para criar obras).
+
+| Nível do personagem | Ações de interlúdio |
+|---------------------|---------------------|
+| 1–10                | 3                   |
+| 11–20               | 4                   |
+
+**O interlúdio não recupera nada sozinho.** PV e PM só voltam se o personagem usar a ação **Descansar** (ou uma habilidade que diga o contrário). Quem passa o interlúdio inteiro treinando e criando chega à próxima cena com os PV e PM que tinha.
+
+**Recursos.** Recursos representam materiais, mantimentos, ferramentas e tempo bem aproveitado, e são gastos por várias ações deste capítulo. Eles são obtidos principalmente com a ação Coletar Recursos, com a ação Esfolar (Capítulo 13) e por recompensas narrativas. Alguns recursos são específicos — como ingredientes (só para culinária) ou retalhos (só para vestimentas) — e só podem ser usados para aquilo que seu texto indica.
+
+*Em jogo:* a ordem em que as ações são feitas importa. Coletar recursos antes de criar arte ou descansar permite gastar no mesmo interlúdio o que foi encontrado.
+
+## Ações de interlúdio
+
+| Ação                     | Custo em recursos           | Efeito resumido                                    |
+|--------------------------|-----------------------------|----------------------------------------------------|
+| 1. Descansar            | 1 a 4                       | Cada recurso recupera 50% dos PV ou dos PM máximos |
+| 2. Treinar Vitalidade   | 2                           | +PV máximos iguais a ⅓ do nível                    |
+| 3. Treinar Energia      | 2                           | +PM máximos iguais a ⅓ do nível                    |
+| 4. Treinar Perícia      | —                           | +1 ponto em uma perícia                            |
+| 5. Treinar Domínio      | 3                           | +1 ponto em um domínio                             |
+| 6. Treinar Elemento     | 2                           | +1 ponto em um elemento                            |
+| 7. Ação de Origem       | Varia                       | Efeito da sua origem (Capítulo 3)                  |
+| 8. Criar Arte           | 2 (ou 1 para reparar)       | Cria ou repara uma obra encantada                  |
+| 9. Refinar Equipamentos | 1 (3 para munição especial) | +1 em um valor do equipamento, ou munição          |
+| 10. Coletar Recursos    | —                           | Exploração ÷ 10 recursos                           |
+| 11. Domesticar Criatura | — (3 para vantagem)         | Transforma uma criatura capturada em aliado        |
+| 12. Planejar            | —                           | +1 por participante em testes que sigam o plano    |
+
+### 1. Descansar
+
+Ao realizar a ação Descansar, o personagem opta por tirar um tempo para si, equilibrar sua mente e seu corpo e se recuperar dos efeitos de um dia cansativo. Gastando uma ação de interlúdio e de **1 a 4 recursos**, o personagem recupera, **para cada recurso gasto, 50% do total de um dos seus status** — Vitalidade (PV) ou Mana (PM), à escolha dele a cada recurso. Cada uso de Descansar também remove 1 nível de Exaustão (Capítulo 10).
+
+| Recursos gastos | Exemplos de recuperação                             |
+|-----------------|-----------------------------------------------------|
+| 1               | 50% dos PV **ou** 50% dos PM                        |
+| 2               | 100% dos PV; **ou** 100% dos PM; **ou** 50% de cada |
+| 3               | 100% de um e 50% do outro                           |
+| 4               | 100% dos PV e 100% dos PM                           |
+
+*Em jogo:* a recuperação nunca ultrapassa o máximo. Gastar recursos além do necessário não traz benefício extra.
+
+### 2. Treinar Vitalidade
+
+O personagem dedica seu tempo livre a enrijecer o corpo e a se acostumar com a sensação do próprio sangue escorrendo pela pele, tornando-se mais capaz de lidar com as provações físicas que o caminho lhe lançará. Gastando uma ação de interlúdio e **2 recursos**, ele recebe permanentemente PV máximos iguais a um terço do seu nível atual (aproximando para cima).
+
+### 3. Treinar Energia
+
+Focando em técnicas de respiração e em exercícios cardiovasculares, o personagem torna seu corpo e sua alma mais duráveis perante o mundo, o que se reflete na capacidade de lançar mais magias e agir com mais frequência em momentos de estresse. Gastando uma ação de interlúdio e **2 recursos**, ele recebe permanentemente PM máximos iguais a um terço do seu nível atual (aproximando para cima).
+
+### 4. Treinar Perícia
+
+Estudar um novo assunto ou se aprimorar em algo que já se sabe fazer é sempre recompensador em momentos de calmaria, e útil em momentos de estresse. Gastando uma ação de interlúdio, o personagem recebe **1 ponto de treinamento** para colocar em qualquer perícia que tenha desbloqueada, respeitando o limite de pontos investidos em uma mesma perícia (nível do personagem + 2; veja o Capítulo 2).
+
+### 5. Treinar Domínio
+
+Aumentar sua capacidade mágica é aumentar sua capacidade de produzir arte. Gastando uma ação de interlúdio e **3 recursos**, o personagem treina um de seus quatro domínios (Invocação, Manipulação, Emanação ou Transformação) e recebe **+1 ponto** no domínio escolhido.
+
+### 6. Treinar Elemento
+
+A arte é tão impactante em uma magia quanto a natureza ao seu redor. Entrar em comunhão com o mundo natural torna a capacidade de produzir efeitos de um elemento ainda mais poderosa. Gastando uma ação de interlúdio e **2 recursos**, o personagem treina sua conexão com qualquer um dos 12 elementos (exceto Espírito) e recebe **+1 ponto** no elemento escolhido.
+
+*Em jogo:* o elemento Espírito só cresce por Aspecto Espiritual (Capítulo 4) e por Dote Espiritual (Capítulo 6).
+
+### 7. Ação de Origem
+
+Todo personagem carrega consigo muito do que viveu e aprendeu em sua terra natal, incluindo ritos, costumes e práticas de seu povo que ainda usa para obter certas vantagens quando necessário. Gastando uma ação de interlúdio, o personagem realiza a ação de origem descrita na sua origem (Capítulo 3), pagando os custos que ela indicar.
+
+### 8. Criar Arte
+
+Alguns artistas precisam de um método de criação mais rigoroso e específico. Diferentemente de um Lutador ou de um Músico, que demonstram sua arte no momento em que precisam do efeito mágico, artistas como joalheiros e escritores precisam de tempo para compor suas peças — que, pelo esmero adicional envolvido, se tornam mais poderosas que as artes instantâneas.
+
+- **Criar:** gastando uma ação de interlúdio e **2 recursos**, o personagem cria uma obra de arte da sua especialização e a imbui com um encantamento, seguindo as regras de criação de encantamentos (Capítulo 9). Cada recurso extra gasto concede +1 carga ou +2 PE, à escolha.
+
+- **Reparar:** alternativamente, gastando uma ação de interlúdio e **1 recurso**, o personagem conserta uma obra criada por ele ou por alguém da mesma especialização; a obra recupera todas as cargas perdidas.
+
+### 9. Refinar Equipamentos
+
+É sempre bom verificar o equipamento em um momento de tranquilidade, especialmente sem saber o que o destino reserva. Gastando uma ação de interlúdio e **1 recurso**, o personagem escolhe um equipamento seu (ou de um aliado que o autorize) e o refina, concedendo um dos bônus abaixo, de acordo com o que o equipamento oferece:
+
+- +1 de RD (se oferecer RD);
+
+- +1 de Defesa (se oferecer Defesa);
+
+- +1 no teste de ataque (se for usado para atacar);
+
+- +1 no dano ou efeito do ataque (se causar dano ou efeito em ataques);
+
+- +1 no efeito geral (se oferecer outro efeito).
+
+Um mesmo equipamento pode ser refinado múltiplas vezes no mesmo interlúdio. Alternativamente, gastando 1 recurso, o personagem pode criar um pacote de munição simples, ou, gastando 3 recursos, um pacote de munição especial (veja a seção de munições no Capítulo 8).
+
+### 10. Coletar Recursos
+
+Explorar as redondezas em busca de materiais úteis e valiosos é sempre bom para um grupo que precisa de recursos para quase todas as ações de interlúdio. O personagem faz um **teste de Exploração**: o resultado dividido por 10 (aproximando para baixo) é o número de recursos encontrados. Se o d20 mostrar um 20 natural, ele encontra 1 recurso extra.
+
+| Resultado do teste | Recursos |
+|--------------------|----------|
+| 1–9                | 0        |
+| 10–19              | 1        |
+| 20–29              | 2        |
+| 30–39              | 3        |
+
+### 11. Domesticar Criatura
+
+Ao longo de suas andanças, um grupo de aventureiros cruza com animais, monstros, feras e criaturas de todos os tipos. Se o grupo capturar uma criatura viva, durante um interlúdio um personagem pode gastar uma ação de interlúdio para tentar domesticá-la.
+
+O personagem faz um teste de **Adestramento** oposto a um teste de **Vontade** da criatura. Se o resultado dele superar o da criatura por **5 ou mais**, a criatura é domesticada; caso contrário, a tentativa falha.
+
+- Dependendo de como o grupo tratou a criatura, o Narrador pode dar a ela um bônus ou uma penalidade de até 10 pontos no teste.
+
+- Antes do teste, o personagem pode gastar **3 recursos** para fazer o teste com vantagem.
+
+- Uma criatura domesticada se torna um aliado de nível iniciante, de um tipo definido pelo Narrador (veja o Capítulo 12).
+
+### 12. Planejar
+
+Embora o futuro pertença somente aos deuses, ter uma rota bem estruturada para o que será feito a seguir é sempre bem-vindo. Um ou mais companheiros (cada um gastando a própria ação de interlúdio) se reúnem e traçam um plano claro, conversando entre si, definindo metas, métodos e estruturas — efetivamente conversando sobre o que pretendem fazer a seguir e como. Até o próximo interlúdio, todos os envolvidos recebem **+1 para cada personagem que gastou sua ação planejando** em todos os testes diretamente ligados a seguir o plano proposto.
+
+Deixar o plano em aberto ou usar palavras vagas para torná-lo mais versátil pode não ser uma boa ideia: quando houver brecha de interpretação, vale a interpretação do Narrador, que decide se o bônus se aplica àquela ação.
